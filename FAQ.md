@@ -42,6 +42,10 @@ Con un **Apple ID gratuito** le app installate da Xcode durano 7 giorni. Con l'*
 
 Quando `amuled` viene fermato (o la connessione cade), l'app se ne accorge, si **disconnette automaticamente** e mostra il banner "Server interrotto" nella schermata di connessione. È il comportamento previsto: riavvia il server e premi di nuovo Connetti.
 
+## La cronologia dei file già scaricati è sparita dopo un aggiornamento
+
+Risolto dalla build 11. Nelle versioni precedenti, aggiungendo nuovi campi ai dati salvati, la cronologia (file già scaricati, mostrati in verde nella ricerca) poteva non essere più letta dopo un aggiornamento dell'app. Ora la lettura dei dati salvati è **resiliente ai cambi di schema**: la cronologia sopravvive agli aggiornamenti e, se presente, viene recuperata anche quella salvata dalle versioni precedenti.
+
 ## Da quanti giorni un file è in download?
 
 Nei Trasferimenti l'app mostra l'**età** di ogni download (colonna "Età" su macOS, "da N giorni" su iOS). Nota: il conteggio parte da quando l'app ha visto il file per la prima volta, perché il protocollo EC non fornisce la data reale di creazione del `.part` sul server.
