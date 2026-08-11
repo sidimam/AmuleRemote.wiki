@@ -12,7 +12,7 @@
 
 ## Ricerca
 
-- Modalità **Locale**, **Globale (server)** e **Kademlia** (default: Globale).
+- Modalità **Locale** e **Globale (server)** — default: Globale. *(La ricerca su Kademlia non è offerta; la rete Kad resta comunque avviabile/arrestabile dalla sezione Server.)*
 - Filtri: **tipo di file**, **estensione**, **dimensione minima/massima** (KB/MB/GB su Mac).
 - **Ricerca a schede**: ogni ricerca apre una scheda; puoi tornare alle ricerche precedenti e scaricare i file quando vuoi.
 - **Timeout automatico** di 120 secondi: una ricerca troppo lunga si ferma da sola (i risultati già ricevuti restano).
@@ -35,16 +35,22 @@
 - Velocità, limiti, utenti/file per rete, nodi Kad, totali di sessione.
 - **Log del server** in tempo reale.
 
-## Impostazioni avanzate di aMule (remote)
+## Impostazioni di aMule (remote)
 
-Lette e **scritte** direttamente su `amuled`:
+Lette e **scritte** direttamente su `amuled`. La struttura rispecchia le voci di `amule.conf`.
 
+**macOS** — set completo:
+
+- **Generale**: nickname, cartelle (incoming, temp, condivise), categorie.
 - **Connessione**: limiti di banda, porte TCP/UDP, limiti connessioni, reti abilitate.
 - **Server**: gestione lista, connessione sicura, punteggio, ecc.
 - **File**: ICH, AICH, allocazione, spazio libero, nuovi download in pausa…
-- **Sicurezza**: ipfilter, offuscamento del protocollo, SecIdent.
-- **Cartelle**: incoming, temp e cartelle condivise aggiuntive.
-- **Filtri messaggi**, firma in linea, core tweaks, webserver, Kademlia.
+- **Sicurezza**: ipfilter, offuscamento del protocollo, SecIdent, chi vede i condivisi.
+- **Filtri**: filtro messaggi, firma in linea.
+- **Avanzate**: core tweaks (buffer, coda upload, keepalive) e URL nodes.dat Kademlia.
+- **Controllo remoto**: webserver (amuleweb).
+
+**iOS / iPadOS** — le voci più utili: Generale e cartelle, Connessione, Server, File, Sicurezza, Avanzate.
 
 ## Specifico per iOS / iPadOS
 
