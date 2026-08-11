@@ -2,7 +2,7 @@
 
 ## Trasferimenti (download)
 
-- Coda download con **avanzamento**, velocità, **fonti**, tempo stimato e priorità.
+- Coda download con **avanzamento**, velocità, **fonti**, tempo stimato, priorità ed **età** (da quanti giorni il file è in coda).
 - Barra di avanzamento **colorata** per stato: verde = completo, blu = in trasferimento, arancione = in pausa, rosso = in attesa senza fonti, rosso scuro = errore.
 - Azioni: **pausa / riprendi / ferma / elimina**, impostazione **priorità** (bassa/normale/alta/auto), assegnazione **categoria**.
 - **Selezione multipla** per applicare le azioni a più file insieme.
@@ -17,6 +17,7 @@
 - **Ricerca a schede**: ogni ricerca apre una scheda; puoi tornare alle ricerche precedenti e scaricare i file quando vuoi.
 - **Timeout automatico** di 120 secondi: una ricerca troppo lunga si ferma da sola (i risultati già ricevuti restano).
 - Doppio clic / tocco per avviare il download di un risultato.
+- **Risultati evidenziati**: un file già presente nei tuoi trasferimenti appare in **rosso**, uno già scaricato in precedenza in **verde**.
 
 ## Server
 
@@ -59,6 +60,7 @@ Lette e **scritte** direttamente su `amuled`. La struttura rispecchia le voci di
 - **Ordinamento** delle liste (incluso "Appena aggiunti").
 - **Disconnessione automatica** dopo un periodo di inattività **impostabile** (default 120 s) per risparmiare batteria e dati.
 - Salvataggio di server e password nel **Portachiavi**.
+- **Server interrotto**: se `amuled` si ferma, l'app si disconnette da sola e mostra un banner "Server interrotto" invece di un errore di rete tecnico (vale anche su macOS).
 
 ## Specifico per macOS
 

@@ -38,6 +38,14 @@ Risolto in una build recente: prima un aggiornamento interno la cancellava subit
 
 Con un **Apple ID gratuito** le app installate da Xcode durano 7 giorni. Con l'**Apple Developer Program** durano 1 anno (e puoi usare TestFlight). Vedi [Installazione su iPhone/iPad](Installazione-su-iPhone-e-iPad).
 
+## Cosa significa il banner "Server interrotto"?
+
+Quando `amuled` viene fermato (o la connessione cade), l'app se ne accorge, si **disconnette automaticamente** e mostra il banner "Server interrotto" nella schermata di connessione. È il comportamento previsto: riavvia il server e premi di nuovo Connetti.
+
+## Da quanti giorni un file è in download?
+
+Nei Trasferimenti l'app mostra l'**età** di ogni download (colonna "Età" su macOS, "da N giorni" su iOS). Nota: il conteggio parte da quando l'app ha visto il file per la prima volta, perché il protocollo EC non fornisce la data reale di creazione del `.part` sul server.
+
 ## È sicuro esporre la porta 4712 su Internet?
 
 **No.** Il protocollo EC non è cifrato. Usa una **VPN** (WireGuard/Tailscale). Vedi la sezione sicurezza in [Configurazione del server](Configurazione-del-server).
