@@ -12,7 +12,7 @@
 
 ## Ricerca
 
-- Modalità **Locale** e **Globale (server)** — default: Globale. *(La ricerca su Kademlia non è offerta; la rete Kad resta comunque avviabile/arrestabile dalla sezione Server.)*
+- Modalità **Locale** e **Globale (server)** — default: Globale. *(La ricerca su Kademlia non è offerta; su macOS la rete Kad resta comunque avviabile/arrestabile dalla sezione Server.)*
 - Filtri: **tipo di file**, **estensione**, **dimensione minima/massima** (KB/MB/GB su Mac).
 - **Ricerca a schede**: ogni ricerca apre una scheda; puoi tornare alle ricerche precedenti e scaricare i file quando vuoi.
 - **Timeout automatico** di 120 secondi: una ricerca troppo lunga si ferma da sola (i risultati già ricevuti restano).
@@ -24,7 +24,8 @@
 - Elenco server con **utenti**, **file**, **ping** e conteggio errori.
 - **Connetti** a un server specifico (doppio clic / tocco), **connessione automatica**, **disconnetti**.
 - **Aggiungi** / **rimuovi** server, **aggiorna la lista** da URL (`server.met`).
-- Controllo delle reti **eD2k** e **Kademlia** (avvia/ferma).
+- Controllo delle reti **eD2k** e **Kademlia** (avvia/ferma) *(macOS)*.
+- Su **iOS** la sezione Server è essenziale: connetti / disconnetti, aggiungi / rimuovi, e un menu con "Aggiorna lista server" e "Ricarica dal server".
 
 ## File condivisi *(solo macOS)*
 
@@ -51,13 +52,15 @@ Lette e **scritte** direttamente su `amuled`. La struttura rispecchia le voci di
 - **Avanzate**: core tweaks (buffer, coda upload, keepalive) e URL nodes.dat Kademlia.
 - **Controllo remoto**: webserver (amuleweb).
 
-**iOS / iPadOS** — le voci più utili: Generale e cartelle, Connessione, Server, File, Sicurezza, Avanzate.
+**iOS / iPadOS** — l'editor completo delle preferenze remote è disponibile su **macOS**. Su iOS la sezione "Altro" è dedicata a diagnostica e informazioni (Statistiche, Log, Test connessione, Informazioni app) anziché alla modifica di `amule.conf`.
 
 ## Specifico per iOS / iPadOS
 
 - Interfaccia a **tab** (Trasferimenti, Ricerca, Server, Altro).
 - **Notifiche** al completamento di un download, con inoltro automatico su **Apple Watch**.
-- **Ordinamento** delle liste (incluso "Appena aggiunti").
+- **Ordinamento** delle liste (incluso "Appena aggiunti"); il controllo di ordinamento è nella stessa posizione (in alto a sinistra) in Ricerca e Trasferimenti.
+- **Test connessione** (in "Altro"): verifica che la **porta EC** (4712) del server risponda e, opzionalmente, che un **webserver** risponda a un dominio configurabile (via HTTPS/HTTP).
+- **Informazioni app** (in "Altro"): versione e numero di build in uso.
 - **Disconnessione automatica** dopo un periodo di inattività **impostabile** (default 120 s) per risparmiare batteria e dati.
 - Salvataggio di server e password nel **Portachiavi**.
 - **Server interrotto**: se `amuled` si ferma, l'app si disconnette da sola e mostra un banner "Server interrotto" invece di un errore di rete tecnico (vale anche su macOS).

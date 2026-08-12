@@ -12,6 +12,10 @@ Significa che l'app non riesce a **risolvere l'indirizzo del server** (errore DN
 
 Se il server non è raggiungibile, la connessione ora **scade dopo 12 secondi** con un messaggio d'errore. Se resta bloccato: verifica che l'host, la porta e la password siano corretti e che il server sia raggiungibile (VPN attiva se sei fuori casa).
 
+## Come verifico se il server è raggiungibile?
+
+Su iOS, in **Altro → Test connessione**, puoi controllare se la **porta EC** (4712) del server risponde e, opzionalmente, se un **webserver** risponde a un dominio che indichi tu (via HTTPS o HTTP). Utile per capire se il problema è di rete/VPN prima ancora di provare il login. Il test non usa la password: verifica solo la raggiungibilità.
+
 ## "Autenticazione fallita: password errata"
 
 `ECPassword` in `amule.conf` deve contenere **l'hash MD5** della password, non la password in chiaro. Rigeneralo con:
