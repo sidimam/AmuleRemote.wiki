@@ -4,6 +4,10 @@
 
 Assicurati di usare una versione recente. Un bug ormai risolto lasciava le liste vuote perché le richieste EC concorrenti si sovrapponevano. Aggiorna all'ultima build.
 
+## Errore "NWError -65554 NoSuchRecord" al login
+
+Significa che l'app non riesce a **risolvere l'indirizzo del server** (errore DNS). La causa più comune è uno **spazio accidentale** all'inizio o alla fine dell'host (es. incollato con uno spazio davanti). Dalla build 12 l'app rimuove automaticamente gli spazi dall'host; se usi una versione precedente, cancella e riscrivi l'indirizzo del server senza spazi. Verifica anche che l'hostname sia corretto e raggiungibile (VPN attiva se sei fuori casa).
+
 ## Il tasto "Connetti" resta con la rotellina all'infinito
 
 Se il server non è raggiungibile, la connessione ora **scade dopo 12 secondi** con un messaggio d'errore. Se resta bloccato: verifica che l'host, la porta e la password siano corretti e che il server sia raggiungibile (VPN attiva se sei fuori casa).
