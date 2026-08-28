@@ -1,5 +1,9 @@
 # Funzionalità
 
+## Modalità demo
+
+Dalla schermata di connessione, il pulsante **"Prova la modalità demo"** (o l'inserimento di `DEMO` come host e `DEMO` come password) apre l'app **popolata con dati di esempio** — contenuti liberi come open movie, ISO Linux e testi del Progetto Gutenberg — senza bisogno di un server. Tutte le funzioni sono utilizzabili e simulate in locale (nessuna connessione di rete): utile per esplorare l'app prima di configurare `amuled`. Per uscire: *Altro → Disconnetti* (iOS) o Disconnetti (macOS).
+
 ## Trasferimenti (download)
 
 - Coda download con **avanzamento**, velocità, **fonti**, tempo stimato, priorità ed **età** (da quanti giorni il file è in coda).

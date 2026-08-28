@@ -1,5 +1,9 @@
 # FAQ e risoluzione problemi
 
+## Posso provare l'app senza avere un server aMule?
+
+Sì: nella schermata di connessione tocca **"Prova la modalità demo"** (oppure inserisci `DEMO` come host e `DEMO` come password). L'app si popola con dati di esempio e tutte le funzioni sono utilizzabili, senza alcuna connessione di rete. Per uscire dalla demo usa Disconnetti.
+
 ## L'app si connette ma non vedo download / server / configurazione
 
 Assicurati di usare una versione recente. Un bug ormai risolto lasciava le liste vuote perché le richieste EC concorrenti si sovrapponevano. Aggiorna all'ultima build.
