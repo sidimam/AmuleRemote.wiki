@@ -8,6 +8,7 @@ L'app non scarica file sul dispositivo e non contiene alcun catalogo di contenut
 
 ## Indice del wiki
 
+- **[📥 Download](Download)** — scarica l'app per macOS (DMG notarizzato) e iOS
 - **[Configurazione del server](Configurazione-del-server)** — come abilitare le External Connections su `amuled` (incluso Unraid/Docker)
 - **[Funzionalità](Funzionalità)** — elenco completo di cosa puoi fare
 - **[Compilazione e firma](Compilazione-e-firma)** — come compilare le app da sorgente
@@ -20,8 +21,8 @@ L'app non scarica file sul dispositivo e non contiene alcun catalogo di contenut
 
 | Piattaforma | Come si ottiene |
 |---|---|
-| **macOS** | app firmata localmente, in `aMule Remote.app` |
-| **iPhone / iPad** | via Xcode (cavo) o TestFlight |
+| **macOS** | **[DMG dalla pagina Release](https://github.com/sidimam/AmuleRemoteiOS/releases/latest)** — firmato Developer ID e notarizzato da Apple (vedi [Download](Download)) |
+| **iPhone / iPad** | TestFlight (App Store in revisione) o Xcode |
 
 ## Requisiti
 
