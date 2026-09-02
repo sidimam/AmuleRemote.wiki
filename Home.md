@@ -6,6 +6,17 @@ L'app non scarica file sul dispositivo e non contiene alcun catalogo di contenut
 
 > Compatibile con il protocollo EC `0x0204` (aMule 2.3.x).
 
+<p align="center">
+  <a href="https://github.com/sidimam/AmuleRemoteiOS/releases/latest/download/aMuleRemote-macOS.dmg">
+    <img src="https://img.shields.io/badge/macOS-Scarica_il_DMG_(ultima_versione)-0071e3?style=for-the-badge&logo=apple&logoColor=white" alt="Scarica il DMG per macOS" height="44">
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://apps.apple.com/it/app/amule-remote/id6800020841">
+    <img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/it-it?size=250x83" alt="Scarica dall'App Store per iPhone e iPad" height="44">
+  </a>
+</p>
+
+
 ## Indice del wiki
 
 - **[📥 Download](Download)** — scarica l'app per macOS (DMG notarizzato) e iOS
