@@ -22,8 +22,8 @@ app, stessa firma) per chi preferisce lo zip.
 
 ## iPhone / iPad
 
-- **TestFlight / App Store**: l'app iOS è in revisione per l'App Store; nel
-  frattempo è distribuita agli utenti invitati via TestFlight.
+- **App Store**: [aMule Remote su App Store](https://apps.apple.com/it/app/amule-remote/id6800020841) — la versione 1.1 (build 16) è in arrivo, con app per **Apple Watch** inclusa.
+- **TestFlight**: build di anteprima per gli utenti invitati.
 - **Da sorgente**: si compila con Xcode — vedi
   [Installazione su iPhone/iPad](Installazione-su-iPhone-e-iPad).
 

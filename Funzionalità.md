@@ -1,5 +1,17 @@
 # Funzionalità
 
+## Novità della versione 1.1 (build 16)
+
+- **Tema chiaro / scuro / di sistema** — selettore su iOS (*Altro → Impostazioni app*) e macOS (*Impostazioni, ⌘,*).
+- **7 lingue**: italiano, inglese, spagnolo, francese, tedesco, cinese semplificato e arabo (layout destra→sinistra) — selettore in-app con opzione **Sistema**, cambio immediato dell'interfaccia.
+- **Profili server**: più server amuled salvati con nome; **profilo predefinito** ★ proposto all'avvio; cambio rapido dalla tab Altro (iOS) o dal footer della barra laterale (macOS). Il server già configurato migra da solo al primo avvio.
+- **Blocco con Face ID / Touch ID** (opzionale): l'app chiede l'autenticazione biometrica all'apertura e, su iOS, al ritorno in primo piano; fallback al codice del dispositivo.
+- **Notifiche**: download completati e **disconnessioni dalle reti eD2k/Kad**. Su iOS il monitoraggio continua anche dopo la disconnessione per inattività (controllo al minuto finché l'app è aperta) e periodicamente in background con il Background App Refresh.
+- **App per Apple Watch**: velocità down/up, stato reti e coda download con avanzamento, sincronizzati dall'iPhone; le notifiche arrivano al polso.
+- **Siri e Comandi rapidi** *(iOS)*: «Stato di aMule Remote», «Metti in pausa i download», «Riprendi i download», «Aggiungi link eD2k» — funzionano anche ad app chiusa.
+- **Link `ed2k://` cliccabili**: un tocco/clic su un link eD2k in Safari, Mail o altrove apre l'app e accoda il download previa conferma.
+- **Icona adattiva**: variante scura e "tinted" su iOS 18+; su macOS l'icona del Dock segue il tema di sistema.
+
 ## Modalità demo
 
 Dalla schermata di connessione, il pulsante **"Prova la modalità demo"** (o l'inserimento di `DEMO` come host e `DEMO` come password) apre l'app **popolata con dati di esempio** — contenuti liberi come open movie, ISO Linux e testi del Progetto Gutenberg — senza bisogno di un server. Tutte le funzioni sono utilizzabili e simulate in locale (nessuna connessione di rete): utile per esplorare l'app prima di configurare `amuled`. Per uscire: *Altro → Disconnetti* (iOS) o Disconnetti (macOS).
