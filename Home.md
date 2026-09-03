@@ -33,7 +33,7 @@ L'app non scarica file sul dispositivo e non contiene alcun catalogo di contenut
 | Piattaforma | Come si ottiene |
 |---|---|
 | **macOS** | **[DMG dalla pagina Release](https://github.com/sidimam/AmuleRemoteiOS/releases/latest)** — firmato Developer ID e notarizzato da Apple (vedi [Download](Download)) |
-| **iPhone / iPad** | TestFlight (App Store in revisione) o Xcode |
+| **iPhone / iPad** | **[App Store](https://apps.apple.com/it/app/amule-remote/id6800020841)** (gratis) — o da sorgente con Xcode |
 
 ## Requisiti
 
