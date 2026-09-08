@@ -1,0 +1,96 @@
+# Features
+
+## What's new in version 1.2 (build 17)
+
+- **Notifications, redesigned** — one master **Notifications** switch: turning it on asks for permission and sends a test notification ("Notifications on"); turning it off silences everything. Under it, separate toggles for **completed downloads**, **eD2k/Kad disconnections** and **checks while disconnected**, plus a **check interval** (1, 5, 15, 30 minutes or 1 hour). Checks keep running after the idle disconnect on every platform (iPhone, iPad, Mac, Apple Vision Pro); on iOS they also run in the background with Background App Refresh (never more often than every 15 minutes, to protect the battery). eD2k/Kad drops are reported **only when the server's auto-reconnect is off** — if amuled reconnects by itself there is nothing to warn about.
+- **Apple Vision Pro** — native visionOS app, same features as iPhone/iPad.
+- **App icon colors** — seven colors (green, blue, red, orange, purple, teal, graphite), each with light, dark and tinted variants, selectable in the app settings on iPhone, iPad and Vision Pro; on the Mac the Dock icon follows the chosen color and the system theme. (Apple Watch keeps the original icon: watchOS has no API for alternate icons.)
+- **Mac app aligned with iOS/iPad** — same buttons, icons and layout in Transfers, Search, Servers, Statistics and Settings; the Mac gets the "Disconnect after inactivity" setting too.
+- **Transfers toolbar** — a single ✓ button opens a menu with **Select** (multi-selection with the action bar: resume, pause, stop, priority, delete) and **Remove completed**.
+- **Show/hide password** (eye icon) in every password field.
+- **Fixes** — the Mac theme no longer gets stuck in dark mode when switching System → Dark → Light; a search that occasionally didn't start on the first try now always starts (the app stops any stale search on the server first).
+- **Icons everywhere** — SF Symbols on every list row and setting.
+- **English store listing** and availability in more countries (including those where Apple Vision Pro is sold).
+
+## Version 1.1 (build 16)
+
+- **Light / dark / system theme** — selector on iOS (*More → App settings*) and macOS (*Settings, ⌘,*).
+- **7 languages**: English, Italian, Spanish, French, German, Simplified Chinese and Arabic (right-to-left layout) — in-app selector with a **System** option, the interface switches immediately.
+- **Server profiles**: several named amuled servers; a **default profile** ★ proposed at launch; quick switching from the More tab (iOS) or the sidebar footer (macOS).
+- **Face ID / Touch ID lock** (optional): the app asks for biometric authentication when opened and, on iOS, when it returns to the foreground; falls back to the device passcode.
+- **Apple Watch app**: down/up speeds, network status and the download queue with progress, mirrored from the iPhone; notifications reach the wrist.
+- **Siri and Shortcuts** *(iOS)*: "aMule Remote status", "Pause downloads", "Resume downloads", "Add eD2k link" — they also work with the app closed.
+- **Clickable `ed2k://` links**: a tap/click on an eD2k link in Safari, Mail or elsewhere opens the app and queues the download after confirmation.
+- **Adaptive icon**: dark and tinted variants on iOS 18+; the Mac Dock icon follows the system theme.
+
+## Demo mode
+
+On the connection screen, the **"Try the demo mode"** button (or `DEMO` as host and `DEMO` as password) opens the app **filled with sample data** — free content such as open movies, Linux ISOs and Project Gutenberg texts — with no server at all. Every feature works and is simulated locally (no network traffic): handy to explore the app before configuring `amuled`. To leave: *More → Disconnect* (iOS) or Disconnect (macOS). On Apple Vision Pro the demo button sits in the top-right corner of the connection window.
+
+## Transfers (downloads)
+
+- Download queue with **progress**, speed, **sources**, ETA, priority and **age** (how many days the file has been queued).
+- Progress bar **colored by state**: green = complete, blue = transferring, orange = paused, red = waiting with no sources, dark red = error.
+- Actions: **pause / resume / stop / delete**, **priority** (low/normal/high/auto), **category** assignment.
+- **Multi-selection** (✓ → Select) with an action bar to apply actions to several files at once.
+- **Add eD2k links** (`ed2k://…`).
+- **Remove completed**; completed files stay visible until you remove them.
+- Real file names are shown (not the internal `.part` paths).
+
+## Search
+
+- **Local** and **Global (server)** modes — default: Global. *(Kademlia search is not offered; on macOS the Kad network can still be started/stopped from the Servers section.)*
+- Filters: **file type**, **extension**, **min/max size** (KB/MB/GB on the Mac), minimum availability (Mac).
+- **Tabbed search**: every search opens a tab; go back to previous searches and download files whenever you like.
+- **Automatic timeout** of 120 seconds: a search that runs too long stops by itself (results already received are kept).
+- Double-click / tap a result to start downloading it.
+- **Highlighted results**: a file already in your transfers appears in **red**, one you already downloaded in **green**.
+
+## Servers
+
+- Server list with **users**, **files**, **ping** and error count.
+- **Connect** to a specific server (double-click / tap), **automatic connection**, **disconnect**.
+- **Add** / **remove** servers, **update the list** from a URL (`server.met`).
+- **eD2k** and **Kademlia** network controls (start/stop) *(macOS)*.
+- On **iOS** the Servers section is essential: connect / disconnect, add / remove, and a "…" menu with "Update server list" and "Reload from server".
+
+## Shared files *(macOS only)*
+
+- List of shared files with requests, uploads and priority.
+- Reload shared folders, copy eD2k link.
+
+## Statistics and log
+
+- Speeds, limits, users/files per network, Kad nodes, session totals — with the same sections and icons on every platform.
+- **Server log** in real time.
+
+## aMule preferences (remote, macOS)
+
+Read and **written** directly on `amuled`. The structure mirrors `amule.conf`:
+
+- **General**: nickname, folders (incoming, temp, shared), categories.
+- **Connection**: bandwidth limits, TCP/UDP ports, connection limits, enabled networks, auto-reconnect.
+- **Servers**: list management, safe connect, score system, etc.
+- **Files**: ICH, AICH, allocation, free space, new downloads paused…
+- **Security**: ipfilter, protocol obfuscation, SecIdent, who can see shared files.
+- **Filters**: message filter, online signature.
+- **Tweaks**: core tweaks (buffers, upload queue, keepalive) and the Kademlia nodes.dat URL.
+- **Remote control**: web server (amuleweb).
+
+On iOS / iPadOS / visionOS the "More" tab is dedicated to diagnostics and app settings (Statistics, Log, Connection test, Profiles, App settings, Notifications, About) rather than editing `amule.conf`.
+
+## iOS / iPadOS / visionOS specifics
+
+- **Tab** interface (Transfers, Search, Servers, More).
+- **Sorting** for every list (including "Just added"); the sort control sits in the same place (top left) in Search and Transfers.
+- **Connection test** (in "More"): checks that the server's **EC port** (4712) answers and, optionally, that a **web server** answers at a domain you provide (HTTPS/HTTP).
+- **About** (in "More"): version and build number in use.
+- **Automatic disconnect** after a configurable idle period (default 120 s) to save battery and data.
+- Server and password saved in the **Keychain**.
+- **Server stopped**: if `amuled` stops, the app disconnects by itself and shows a "Server stopped" banner instead of a technical network error (on macOS too).
+
+## macOS specifics
+
+- Sortable column tables in the aMuleGUI style, with the same toolbar buttons and action bar as iOS.
+- Dedicated **Shared files** section and the full remote **preferences** editor.
+- Settings window (⌘,) with the same rows and icons as the iOS "App settings" and "Notifications" sections, plus a **Profiles** tab.

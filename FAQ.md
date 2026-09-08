@@ -1,67 +1,79 @@
-# FAQ e risoluzione problemi
+# FAQ and troubleshooting
 
-## Posso provare l'app senza avere un server aMule?
+## Can I try the app without an aMule server?
 
-Sì: nella schermata di connessione tocca **"Prova la modalità demo"** (oppure inserisci `DEMO` come host e `DEMO` come password). L'app si popola con dati di esempio e tutte le funzioni sono utilizzabili, senza alcuna connessione di rete. Per uscire dalla demo usa Disconnetti.
+Yes: on the connection screen tap **"Try the demo mode"** (or enter `DEMO` as host and `DEMO` as password). The app fills up with sample data and every feature works, with no network connection. On Apple Vision Pro the demo button is in the top-right corner of the window. To leave the demo use Disconnect.
 
-## L'app si connette ma non vedo download / server / configurazione
+## How do I install it on the Mac?
 
-Assicurati di usare una versione recente. Un bug ormai risolto lasciava le liste vuote perché le richieste EC concorrenti si sovrapponevano. Aggiorna all'ultima build.
+Three ways: the notarized **DMG** from the [Releases](https://github.com/sidimam/AmuleRemoteiOS/releases/latest) (drag the app to Applications), **Homebrew** (`brew install --cask sidimam/tap/amule-remote`) or the **Mac App Store**. See [Download](Download).
 
-## Errore "NWError -65554 NoSuchRecord" al login
+## Notifications don't arrive
 
-Significa che l'app non riesce a **risolvere l'indirizzo del server** (errore DNS). La causa più comune è uno **spazio accidentale** all'inizio o alla fine dell'host (es. incollato con uno spazio davanti). Dalla build 12 l'app rimuove automaticamente gli spazi dall'host; se usi una versione precedente, cancella e riscrivi l'indirizzo del server senza spazi. Verifica anche che l'hostname sia corretto e raggiungibile (VPN attiva se sei fuori casa).
+Notifications must be turned on in the app first: *More → Notifications* (iOS/iPadOS/visionOS) or *Settings ⌘, → Notifications* (Mac). Turning the master switch on asks the system for permission and sends a test notification. If the permission was denied earlier, enable it in the system Settings (iOS: *Settings → aMule Remote → Notifications*; Mac: *System Settings → Notifications → aMule Remote*). eD2k/Kad disconnection alerts are sent only when the server's **auto-reconnect** is off — if amuled reconnects by itself there is nothing to report. On iOS, background checks depend on Background App Refresh and never run more often than every 15 minutes.
 
-## Il tasto "Connetti" resta con la rotellina all'infinito
+## The app connects but I see no downloads / servers / preferences
 
-Se il server non è raggiungibile, la connessione ora **scade dopo 12 secondi** con un messaggio d'errore. Se resta bloccato: verifica che l'host, la porta e la password siano corretti e che il server sia raggiungibile (VPN attiva se sei fuori casa).
+Make sure you are on a recent version. A long-fixed bug left the lists empty because concurrent EC requests overlapped. Update to the latest build.
 
-## Come verifico se il server è raggiungibile?
+## A search doesn't start
 
-Su iOS, in **Altro → Test connessione**, puoi controllare se la **porta EC** (4712) del server risponde e, opzionalmente, se un **webserver** risponde a un dominio che indichi tu (via HTTPS o HTTP). Utile per capire se il problema è di rete/VPN prima ancora di provare il login. Il test non usa la password: verifica solo la raggiungibilità.
+Fixed in 1.2: the app now stops any stale search still open on the daemon before starting a new one. If you are on an older version, retry once or twice.
 
-## "Autenticazione fallita: password errata"
+## Error "NWError -65554 NoSuchRecord" at login
 
-`ECPassword` in `amule.conf` deve contenere **l'hash MD5** della password, non la password in chiaro. Rigeneralo con:
+The app cannot **resolve the server address** (DNS error). The most common cause is a stray **space** at the beginning or end of the host (e.g. pasted with a leading space). The app trims spaces automatically; also check that the hostname is correct and reachable (VPN on if you are away from home).
+
+## The "Connect" button spins forever
+
+If the server is unreachable, the connection **times out after 12 seconds** with an error message. If it stays stuck: check host, port and password, and that the server is reachable (VPN on if you are away from home).
+
+## How do I check whether the server is reachable?
+
+On iOS, in **More → Connection test**, you can check whether the server's **EC port** (4712) answers and, optionally, whether a **web server** answers at a domain you enter (HTTPS or HTTP). Useful to tell network/VPN problems apart before even trying to log in. The test doesn't use the password: it only checks reachability.
+
+## "Authentication failed: wrong password"
+
+`ECPassword` in `amule.conf` must contain the **MD5 hash** of the password, not the plain-text password. Regenerate it with:
 
 ```bash
-echo -n "lamiapassword" | md5sum
+echo -n "mypassword" | md5sum
 ```
 
-E nell'app inserisci la password **in chiaro** (l'app calcola l'hash da sola).
+In the app, enter the password **in plain text** (the app computes the hash itself). Use the eye icon in the password field to check what you typed.
 
-## Quando seleziono un server si connette a un altro
+## I pick a server and it connects to another one
 
-Il comando di connessione è mirato al server scelto, ma se quel server è **morto** (non risponde), è **amuled** stesso che ripiega su un altro server (opzione "Riconnetti automaticamente"). Scegli server con pochi errori e ping basso, oppure disattiva la riconnessione automatica in *Impostazioni aMule → Connessione*.
+The connect command targets the chosen server, but if that server is **dead** (not answering), it is **amuled** itself that falls back to another server ("Reconnect automatically" option). Choose servers with few errors and low ping, or disable automatic reconnection in *aMule preferences → Connection* (Mac app).
 
-## I file completati spariscono dalla lista
+## Completed files disappear from the list
 
-Comportamento normale di `amuled` (rimuove i completati dalla coda). L'app li **mantiene visibili** lato client finché non premi "Rimuovi completati".
+Normal `amuled` behavior (it removes completed files from the queue). The app **keeps them visible** client-side until you use "Remove completed" (✓ menu in Transfers).
 
-## I file completati non finiscono nella cartella giusta / spariscono
+## Completed files don't end up in the right folder / disappear
 
-È una questione di configurazione del **server**, non dell'app: verifica i percorsi in *Impostazioni aMule → Generale → Cartelle sul server* e le mappature del container. Vedi [Configurazione del server](Configurazione-del-server) (sezione Unraid/Docker e la nota sulla cartella temporanea nella cache).
+That's a **server** configuration matter, not the app's: check the paths in *aMule preferences → General → Folders on the server* and the container mappings. See [Server setup](Server-setup) (Unraid/Docker section and the note about the temp folder on the cache).
 
-## La password non si compila da sola con l'AutoFill di iOS
+## The app icon didn't change color
 
-Risolto in una build recente: prima un aggiornamento interno la cancellava subito. Aggiorna all'ultima versione.
+The color applies to iPhone, iPad and Apple Vision Pro (iOS 16+), and to the Mac Dock icon while the app is running. Apple Watch always shows the original icon: watchOS offers no API for alternate icons. On the Mac, the icon shown in the Finder/Applications folder stays the original too.
 
-## L'app iOS scade dopo pochi giorni
+## The iOS app expires after a few days
 
-Con un **Apple ID gratuito** le app installate da Xcode durano 7 giorni. Con l'**Apple Developer Program** durano 1 anno (e puoi usare TestFlight). Vedi [Installazione su iPhone/iPad](Installazione-su-iPhone-e-iPad).
+With a **free Apple ID**, apps installed from Xcode last 7 days. With the **Apple Developer Program** they last 1 year (and you can use TestFlight). The App Store version never expires. See [Installing on iPhone and iPad](Installing-on-iPhone-and-iPad).
 
-## Cosa significa il banner "Server interrotto"?
+## What does the "Server stopped" banner mean?
 
-Quando `amuled` viene fermato (o la connessione cade), l'app se ne accorge, si **disconnette automaticamente** e mostra il banner "Server interrotto" nella schermata di connessione. È il comportamento previsto: riavvia il server e premi di nuovo Connetti.
+When `amuled` is stopped (or the connection drops), the app notices, **disconnects automatically** and shows the "Server stopped" banner on the connection screen. This is expected: restart the server and press Connect again.
 
-## La cronologia dei file già scaricati è sparita dopo un aggiornamento
+## The history of already-downloaded files vanished after an update
 
-Risolto dalla build 11. Nelle versioni precedenti, aggiungendo nuovi campi ai dati salvati, la cronologia (file già scaricati, mostrati in verde nella ricerca) poteva non essere più letta dopo un aggiornamento dell'app. Ora la lettura dei dati salvati è **resiliente ai cambi di schema**: la cronologia sopravvive agli aggiornamenti e, se presente, viene recuperata anche quella salvata dalle versioni precedenti.
+Fixed since build 11. The saved data is now read in a **schema-change-resilient** way: the history survives app updates and, when present, the one saved by earlier versions is recovered too.
 
-## Da quanti giorni un file è in download?
+## How many days has a file been downloading?
 
-Nei Trasferimenti l'app mostra l'**età** di ogni download (colonna "Età" su macOS, "da N giorni" su iOS). Nota: il conteggio parte da quando l'app ha visto il file per la prima volta, perché il protocollo EC non fornisce la data reale di creazione del `.part` sul server.
+In Transfers the app shows each download's **age** ("Age" column on the Mac, "N days" on iOS). Note: the count starts from when the app first saw the file, because the EC protocol doesn't provide the real creation date of the `.part` on the server.
 
-## È sicuro esporre la porta 4712 su Internet?
+## Is it safe to expose port 4712 to the Internet?
 
-**No.** Il protocollo EC non è cifrato. Usa una **VPN** (WireGuard/Tailscale). Vedi la sezione sicurezza in [Configurazione del server](Configurazione-del-server).
+**No.** The EC protocol is not encrypted. Use a **VPN** (WireGuard/Tailscale). See the security section in [Server setup](Server-setup).

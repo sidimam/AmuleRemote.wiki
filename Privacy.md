@@ -1,12 +1,13 @@
 # Privacy
 
-**aMule Remote non raccoglie, non memorizza e non trasmette alcun dato personale.**
+**aMule Remote does not collect, store or transmit any personal data.**
 
-- L'app è un telecomando per un server aMule (`amuled`) **di proprietà dell'utente**. Si connette esclusivamente all'indirizzo del server che l'utente stesso inserisce.
-- L'indirizzo del server e la password di accesso sono salvati **solo sul dispositivo dell'utente**, nel Portachiavi (Keychain) di iOS/iPadOS/macOS, protetti dal sistema operativo.
-- Nessun dato viene inviato agli sviluppatori o a terze parti.
-- Nessuna pubblicità, nessun tracciamento, nessun account.
-- L'unica comunicazione di rete avviene tra il dispositivo e il server aMule indicato dall'utente, tramite il protocollo EC (External Connections).
-- L'app non scarica file sul dispositivo e non contiene alcun catalogo di contenuti.
+- The app is a remote control for an aMule server (`amuled`) **owned by the user**. It connects exclusively to the server address the user enters.
+- The server address and access password are stored **only on the user's device**, in the iOS/iPadOS/visionOS/macOS Keychain, protected by the operating system.
+- No data is sent to the developers or to third parties.
+- No advertising, no tracking, no accounts.
+- The only network communication happens between the device and the aMule server specified by the user, over the EC (External Connections) protocol.
+- The app does not download files to the device and contains no catalog of content.
+- Notifications are generated locally on the device; no push server is involved.
 
-Pagina ufficiale: **https://sidimam.github.io/AmuleRemoteiOS/**
+Official page: **https://sidimam.github.io/AmuleRemoteiOS/**

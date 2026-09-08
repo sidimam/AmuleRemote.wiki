@@ -2,49 +2,56 @@
 
 <p align="center">
   <a href="https://github.com/sidimam/AmuleRemoteiOS/releases/latest/download/aMuleRemote-macOS.dmg">
-    <img src="https://img.shields.io/badge/macOS-Scarica_il_DMG_(ultima_versione)-0071e3?style=for-the-badge&logo=apple&logoColor=white" alt="Scarica il DMG per macOS" height="44">
+    <img src="https://img.shields.io/badge/macOS-Download_the_DMG_(latest)-0071e3?style=for-the-badge&logo=apple&logoColor=white" alt="Download the macOS DMG" height="44">
   </a>
   &nbsp;&nbsp;
-  <a href="https://apps.apple.com/it/app/amule-remote/id6800020841">
-    <img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/it-it?size=250x83" alt="Scarica dall'App Store per iPhone e iPad" height="44">
+  <a href="https://apps.apple.com/app/amule-remote/id6800020841">
+    <img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download on the App Store" height="44">
   </a>
 </p>
 
-## macOS — DMG (consigliato)
+## Mac
 
-Scarica **`aMuleRemote-macOS.dmg`** dall'ultima release:
+### DMG (recommended)
 
-**➡️ [Scarica l'ultima versione](https://github.com/sidimam/AmuleRemoteiOS/releases/latest)**
+Download **`aMuleRemote-macOS.dmg`** from the latest release:
 
-### Installazione
+**➡️ [Download the latest version](https://github.com/sidimam/AmuleRemoteiOS/releases/latest)**
 
-1. Apri il file `.dmg` scaricato.
-2. Nella finestra che si apre, **trascina l'icona di aMule Remote sulla cartella Applications** che trovi accanto.
-3. Espelli il disco e avvia **aMule Remote** dal Launchpad o da `/Applicazioni`.
+1. Open the downloaded `.dmg`.
+2. In the window that appears, **drag the aMule Remote icon onto the Applications folder** next to it.
+3. Eject the disk image and launch **aMule Remote** from Launchpad or `/Applications`.
 
-L'app è firmata con **Developer ID** e **notarizzata da Apple**: si avvia subito,
-senza avvisi di Gatekeeper, senza "clic destro → Apri" e senza richieste di
-password del portachiavi. Richiede un Mac **Apple Silicon** (M1 o successivi) con
-macOS 14 o successivo.
+The app is signed with a **Developer ID** and **notarized by Apple**: it opens right away, with no Gatekeeper warning, no "right-click → Open" and no keychain password prompt. It requires an **Apple Silicon** Mac (M1 or later) running macOS 14 or later.
 
-Nella pagina delle release è disponibile anche `aMuleRemote-macOS.zip` (stessa
-app, stessa firma) per chi preferisce lo zip.
+Every release also ships `aMuleRemote-macOS.zip` (same app, same signature) for those who prefer a zip.
+
+### Homebrew
+
+```bash
+brew install --cask sidimam/tap/amule-remote
+```
+
+The cask installs the very same notarized DMG into `/Applications`; update it with `brew upgrade --cask amule-remote`. The tap lives at [sidimam/homebrew-tap](https://github.com/sidimam/homebrew-tap).
+
+### Mac App Store
+
+The sandboxed Mac build is on the [same App Store page](https://apps.apple.com/app/amule-remote/id6800020841) as the iPhone/iPad app (universal purchase): one download, every Apple device.
 
 ## iPhone / iPad
 
-- **App Store**: [aMule Remote su App Store](https://apps.apple.com/it/app/amule-remote/id6800020841) — la versione 1.1 (build 16) è in arrivo, con app per **Apple Watch** inclusa.
-- **TestFlight**: build di anteprima per gli utenti invitati.
-- **Da sorgente**: si compila con Xcode — vedi
-  [Installazione su iPhone/iPad](Installazione-su-iPhone-e-iPad).
+- **App Store**: [aMule Remote on the App Store](https://apps.apple.com/app/amule-remote/id6800020841) — free, with the **Apple Watch** app included.
+- **TestFlight**: preview builds for invited testers.
+- **From source**: build it with Xcode — see [Installing on iPhone and iPad](Installing-on-iPhone-and-iPad).
 
-## Prova senza server (modalità demo)
+## Apple Vision Pro
 
-Dalla build 15 l'app include una **modalità demo**: nella schermata di
-connessione tocca **"Prova la modalità demo"** (oppure inserisci `DEMO` come
-host e `DEMO` come password). L'app si popola con dati di esempio, senza alcun
-server: utile per esplorare l'interfaccia prima di configurare `amuled`.
+Version 1.2 adds a native **visionOS** app. It is available on the App Store in the countries where Apple Vision Pro is sold (United States, Canada, United Kingdom, France, Germany, Japan, China, Hong Kong, Singapore, Australia, South Korea, United Arab Emirates, Saudi Arabia, Taiwan). Search for "aMule Remote" from the headset, or open the [App Store page](https://apps.apple.com/app/amule-remote/id6800020841).
 
-## Dopo l'installazione
+## Try it without a server (demo mode)
 
-Per collegarti al tuo server serve `amuled` con le **External Connections**
-abilitate: vedi [Configurazione del server](Configurazione-del-server).
+The app includes a **demo mode**: on the connection screen tap **"Try the demo mode"** (or enter `DEMO` as host and `DEMO` as password). On Apple Vision Pro the demo button is in the top-right corner of the connection window. The app fills up with sample data, without any server: handy to explore the interface before configuring `amuled`.
+
+## After installing
+
+To connect to your server you need `amuled` with **External Connections** enabled: see [Server setup](Server-setup).
