@@ -1,7 +1,7 @@
 # Download
 
 <p align="center">
-  <a href="https://github.com/sidimam/AmuleRemoteiOS/releases/latest/download/aMuleRemote-macOS.dmg">
+  <a href="https://github.com/sidimam/AmuleRemote/releases/latest/download/aMuleRemote-macOS.dmg">
     <img src="https://img.shields.io/badge/macOS-Download_the_DMG_(latest)-0071e3?style=for-the-badge&logo=apple&logoColor=white" alt="Download the macOS DMG" height="44">
   </a>
   &nbsp;&nbsp;
@@ -16,7 +16,7 @@
 
 Download **`aMuleRemote-macOS.dmg`** from the latest release:
 
-**➡️ [Download the latest version](https://github.com/sidimam/AmuleRemoteiOS/releases/latest)**
+**➡️ [Download the latest version](https://github.com/sidimam/AmuleRemote/releases/latest)**
 
 1. Open the downloaded `.dmg`.
 2. In the window that appears, **drag the aMule Remote icon onto the Applications folder** next to it.

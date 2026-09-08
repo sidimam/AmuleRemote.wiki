@@ -6,7 +6,7 @@ Yes: on the connection screen tap **"Try the demo mode"** (or enter `DEMO` as ho
 
 ## How do I install it on the Mac?
 
-Three ways: the notarized **DMG** from the [Releases](https://github.com/sidimam/AmuleRemoteiOS/releases/latest) (drag the app to Applications), **Homebrew** (`brew install --cask sidimam/tap/amule-remote`) or the **Mac App Store**. See [Download](Download).
+Three ways: the notarized **DMG** from the [Releases](https://github.com/sidimam/AmuleRemote/releases/latest) (drag the app to Applications), **Homebrew** (`brew install --cask sidimam/tap/amule-remote`) or the **Mac App Store**. See [Download](Download).
 
 ## Notifications don't arrive
 

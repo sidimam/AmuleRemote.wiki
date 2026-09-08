@@ -10,4 +10,4 @@
 - The app does not download files to the device and contains no catalog of content.
 - Notifications are generated locally on the device; no push server is involved.
 
-Official page: **https://sidimam.github.io/AmuleRemoteiOS/**
+Official page: **https://sidimam.github.io/AmuleRemote/**

@@ -7,7 +7,7 @@ The app does not download files to your device and contains no catalog of conten
 > Compatible with EC protocol `0x0204` (aMule 2.3.x).
 
 <p align="center">
-  <a href="https://github.com/sidimam/AmuleRemoteiOS/releases/latest/download/aMuleRemote-macOS.dmg">
+  <a href="https://github.com/sidimam/AmuleRemote/releases/latest/download/aMuleRemote-macOS.dmg">
     <img src="https://img.shields.io/badge/macOS-Download_the_DMG_(latest)-0071e3?style=for-the-badge&logo=apple&logoColor=white" alt="Download the macOS DMG" height="44">
   </a>
   &nbsp;&nbsp;
@@ -31,7 +31,7 @@ The app does not download files to your device and contains no catalog of conten
 
 | Platform | How to get it |
 |---|---|
-| **Mac** | **[DMG from the Releases page](https://github.com/sidimam/AmuleRemoteiOS/releases/latest)** (Developer ID signed, notarized), `brew install --cask sidimam/tap/amule-remote`, or the [Mac App Store](https://apps.apple.com/app/amule-remote/id6800020841) |
+| **Mac** | **[DMG from the Releases page](https://github.com/sidimam/AmuleRemote/releases/latest)** (Developer ID signed, notarized), `brew install --cask sidimam/tap/amule-remote`, or the [Mac App Store](https://apps.apple.com/app/amule-remote/id6800020841) |
 | **iPhone / iPad** | **[App Store](https://apps.apple.com/app/amule-remote/id6800020841)** (free), Apple Watch app included — or from source with Xcode |
 | **Apple Vision Pro** | App Store, in the countries where Vision Pro is sold |
 
