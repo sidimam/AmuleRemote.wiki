@@ -35,3 +35,7 @@ The *Developer Mode* entry appears **only after** Xcode has tried to install a d
 ## Apple Vision Pro
 
 The same project has an `AmuleRemoteVision` target: select an Apple Vision Pro (or the visionOS simulator) as destination and Run. The published app is on the App Store in the countries where Vision Pro is sold.
+
+## Apple TV
+
+The `AmuleRemoteTV` target builds the tvOS app: select an Apple TV (or the tvOS simulator, runtime installed with `xcodebuild -downloadPlatform tvOS`) and Run. The published app is on the App Store on the Apple TV.

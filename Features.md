@@ -1,6 +1,15 @@
 # Features
 
-## What's new in version 1.2 (build 17)
+## What's new in version 1.3 (build 18)
+
+- **Offline mode with local cache** — the old "Disconnected for inactivity" is gone. After the chosen idle period (setting renamed **"Go offline after inactivity"**), or when the app goes to the background, the EC connection is closed to save battery and data, but the last data (transfers, servers, statistics, log) stays on screen under an **Offline · data updated at HH:MM** banner. The connection **resumes by itself** at the first tap or click, when the app returns to the foreground, or with the **Reconnect** button; when you reopen the app the cached snapshot appears instantly while it reconnects. The snapshot is a small JSON file per server in the app's cache folder — no database needed. On the Mac the idle timer is now real (clicks and key presses count as activity) and is **off by default**, so a monitoring window stays live; on Apple TV the app simply goes offline when it leaves the screen.
+- **iCloud sync of server profiles** *(opt-in, off by default)* — *More → App settings → Sync profiles with iCloud* (iPhone/iPad/Vision Pro), *Settings ⌘, → General* (Mac App Store), *Settings* (Apple TV). Profiles, the default profile and deletions travel through **iCloud Key-Value Storage**; passwords through the **iCloud Keychain**. Conflicts are resolved by the most recent change; the same server saved on two devices is merged, not duplicated. A device without profiles shows **"N server profiles found on iCloud · Restore"** on the connection screen. It works on every official build, including the Developer ID DMG (which embeds an iCloud provisioning profile); only a local `swift build` copy without signing lacks it.
+- **Quick actions** — long-press the app icon on iPhone/iPad: **Add eD2k link**, **Pause all downloads**, **Resume all downloads**, **Search**. The app connects by itself if needed (or wakes up from Offline) and reports how many downloads were paused/resumed. On the **Mac** the same actions are in the **Dock menu** (right-click the icon while the app runs) and in the new **Transfers** menu: Add eD2k link… (⌘L), Pause all (⌥⌘P), Resume all (⌥⌘R), Remove completed. visionOS and tvOS have no app-icon menu: Siri and Shortcuts remain the way to act from outside the app there.
+- **Apple TV app** — see [Apple TV](Apple-TV).
+- **About section everywhere** — *More → About* (iPhone/iPad/Vision Pro), *Settings ⌘, → About* and the **About aMule Remote** panel (Mac), *Settings → About* (Apple TV): version and build, author, **MIT license** (full text in the app), **Guide (wiki)**, **Report a problem** (opens a GitHub issue pre-filled with version, build, platform and OS), **Source code**, **Privacy policy**. The Mac **Help** menu links to the same pages.
+- **License** — the project is now released under the [MIT License](https://github.com/sidimam/AmuleRemote/blob/main/LICENSE).
+
+## Version 1.2 (build 17)
 
 - **Notifications, redesigned** — one master **Notifications** switch: turning it on asks for permission and sends a test notification ("Notifications on"); turning it off silences everything. Under it, separate toggles for **completed downloads**, **eD2k/Kad disconnections** and **checks while disconnected**, plus a **check interval** (1, 5, 15, 30 minutes or 1 hour). Checks keep running after the idle disconnect on every platform (iPhone, iPad, Mac, Apple Vision Pro); on iOS they also run in the background with Background App Refresh (never more often than every 15 minutes, to protect the battery). eD2k/Kad drops are reported **only when the server's auto-reconnect is off** — if amuled reconnects by itself there is nothing to warn about.
 - **Apple Vision Pro** — native visionOS app, same features as iPhone/iPad.
@@ -17,7 +26,7 @@
 - **Light / dark / system theme** — selector on iOS (*More → App settings*) and macOS (*Settings, ⌘,*).
 - **7 languages**: English, Italian, Spanish, French, German, Simplified Chinese and Arabic (right-to-left layout) — in-app selector with a **System** option, the interface switches immediately.
 - **Server profiles**: several named amuled servers; a **default profile** ★ proposed at launch; quick switching from the More tab (iOS) or the sidebar footer (macOS).
-- **Face ID / Touch ID lock** (optional): the app asks for biometric authentication when opened and, on iOS, when it returns to the foreground; falls back to the device passcode.
+- **Face ID / Touch ID lock** (optional): the app asks for biometric authentication when opened and, on iOS, when it returns to the foreground; falls back to the device passcode. (Not available on Apple TV.)
 - **Apple Watch app**: down/up speeds, network status and the download queue with progress, mirrored from the iPhone; notifications reach the wrist.
 - **Siri and Shortcuts** *(iOS)*: "aMule Remote status", "Pause downloads", "Resume downloads", "Add eD2k link" — they also work with the app closed.
 - **Clickable `ed2k://` links**: a tap/click on an eD2k link in Safari, Mail or elsewhere opens the app and queues the download after confirmation.
@@ -85,7 +94,7 @@ On iOS / iPadOS / visionOS the "More" tab is dedicated to diagnostics and app se
 - **Sorting** for every list (including "Just added"); the sort control sits in the same place (top left) in Search and Transfers.
 - **Connection test** (in "More"): checks that the server's **EC port** (4712) answers and, optionally, that a **web server** answers at a domain you provide (HTTPS/HTTP).
 - **About** (in "More"): version and build number in use.
-- **Automatic disconnect** after a configurable idle period (default 120 s) to save battery and data.
+- **Offline after inactivity** (default 120 s): the connection is closed to save battery and data, the cached data stays visible and the connection resumes at the first tap or when the app comes back to the foreground (see *What's new in 1.3*).
 - Server and password saved in the **Keychain**.
 - **Server stopped**: if `amuled` stops, the app disconnects by itself and shows a "Server stopped" banner instead of a technical network error (on macOS too).
 
@@ -94,3 +103,4 @@ On iOS / iPadOS / visionOS the "More" tab is dedicated to diagnostics and app se
 - Sortable column tables in the aMuleGUI style, with the same toolbar buttons and action bar as iOS.
 - Dedicated **Shared files** section and the full remote **preferences** editor.
 - Settings window (⌘,) with the same rows and icons as the iOS "App settings" and "Notifications" sections, plus a **Profiles** tab.
+- **Transfers** menu and **Dock menu** with the quick actions (add link, pause all, resume all, remove completed); **Help** menu with wiki, bug report and privacy links; **About aMule Remote** panel with the license.

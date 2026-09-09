@@ -46,6 +46,18 @@ In the app, enter the password **in plain text** (the app computes the hash itse
 
 The connect command targets the chosen server, but if that server is **dead** (not answering), it is **amuled** itself that falls back to another server ("Reconnect automatically" option). Choose servers with few errors and low ping, or disable automatic reconnection in *aMule preferences → Connection* (Mac app).
 
+## What is the "Offline" banner?
+
+Since 1.3 the app no longer disconnects you after the idle period: it closes the connection to save battery and data but keeps the last data on screen, with an *Offline · data updated at HH:MM* banner. Tap or click anywhere (or press **Reconnect**) and the connection resumes. The same happens when the app goes to the background and comes back. Choose the idle period in *App settings → Go offline after inactivity* ("Never" keeps the connection always on; on the Mac this is the default).
+
+## How does iCloud sync work? Do I have to type the password on every device?
+
+Turn on *Sync profiles with iCloud* in the app settings on one device: the profiles go to your iCloud account and the passwords to your **iCloud Keychain** (make sure iCloud Keychain is on in the system settings of each device, otherwise only the profiles arrive and you will be asked for the password once). On the other devices the connection screen offers **Restore N profiles from iCloud**. The sync is optional and can be turned off at any time; nothing is sent to the developer. It works on every official build (App Store, DMG, Homebrew); if the switch is greyed out you are running an unsigned local build.
+
+## Where are the quick actions?
+
+Long-press the app icon on iPhone/iPad (Add eD2k link, Pause all, Resume all, Search). On the Mac right-click the Dock icon while the app is running, or use the **Transfers** menu (⌘L, ⌥⌘P, ⌥⌘R). Apple Vision Pro and Apple TV have no icon menu — use Siri / Shortcuts.
+
 ## Completed files disappear from the list
 
 Normal `amuled` behavior (it removes completed files from the queue). The app **keeps them visible** client-side until you use "Remove completed" (✓ menu in Transfers).

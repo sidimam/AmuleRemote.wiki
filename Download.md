@@ -48,9 +48,13 @@ The sandboxed Mac build is on the [same App Store page](https://apps.apple.com/a
 
 Version 1.2 adds a native **visionOS** app. It is available on the App Store in the countries where Apple Vision Pro is sold (United States, Canada, United Kingdom, France, Germany, Japan, China, Hong Kong, Singapore, Australia, South Korea, United Arab Emirates, Saudi Arabia, Taiwan). Search for "aMule Remote" from the headset, or open the [App Store page](https://apps.apple.com/app/amule-remote/id6800020841).
 
+## Apple TV
+
+Version 1.3 adds a native **tvOS** app (Apple TV HD and Apple TV 4K running tvOS 17 or later). Open the App Store on the Apple TV and search for "aMule Remote"; it is part of the same universal purchase. Tip: turn on **iCloud sync** on your iPhone first — the Apple TV then offers to restore your server profiles, so you never type an address or a password with the remote. See [Apple TV](Apple-TV).
+
 ## Try it without a server (demo mode)
 
-The app includes a **demo mode**: on the connection screen tap **"Try the demo mode"** (or enter `DEMO` as host and `DEMO` as password). On Apple Vision Pro the demo button is in the top-right corner of the connection window. The app fills up with sample data, without any server: handy to explore the interface before configuring `amuled`.
+The app includes a **demo mode**: on the connection screen tap **"Try the demo mode"** (or enter `DEMO` as host and `DEMO` as password). On Apple Vision Pro the demo button is in the top-right corner of the connection window; on Apple TV it sits under the Connect button. The app fills up with sample data, without any server: handy to explore the interface before configuring `amuled`.
 
 ## After installing
 
