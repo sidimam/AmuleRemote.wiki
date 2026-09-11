@@ -20,6 +20,10 @@ codesign --force --deep --sign - "aMule Remote.app"
 
 The last line applies an **ad-hoc signature**, fine for local use. The builds published in the Releases (and via Homebrew) are instead signed with a **Developer ID Application** certificate, hardened runtime, and **notarized by Apple** — see below.
 
+### Exporting for the App Store
+
+`xcodebuild -exportArchive` with `signingStyle: automatic` needs an Apple Account signed in to Xcode (Xcode → Settings → Apple Accounts): without it the export fails with *No Accounts*, and an App Store Connect API key only works for cloud signing if it has the *Access to Cloud Managed Distribution Certificate* permission. Alternative that needs neither: manual signing with a local *Apple Distribution* certificate and App Store provisioning profiles created in the developer portal (`signingStyle: manual`, `provisioningProfiles` per bundle id, `installerSigningCertificate` for the Mac package). The tvOS archive is built with `CODE_SIGNING_ALLOWED=NO` and signed at export time.
+
 ## iOS / iPadOS, watchOS, visionOS, Mac App Store
 
 Requires the **full Xcode** (free from the Mac App Store).
