@@ -58,4 +58,4 @@ The app includes a **demo mode**: on the connection screen tap **"Try the demo m
 
 ## After installing
 
-To connect to your server you need `amuled` with **External Connections** enabled: see [Server setup](Server-setup).
+Since 1.4 the first launch shows a short **guided introduction** that also offers to restore your server profiles from an **iCloud backup** and to allow **notifications**; skip it if you prefer, everything is available later in the app settings. To connect to your server you need `amuled` with **External Connections** enabled: see [Server setup](Server-setup).

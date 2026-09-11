@@ -44,11 +44,11 @@ All App Store targets declare the **iCloud Key-Value Storage** entitlement (`com
 
 See [Installing on iPhone and iPad](Installing-on-iPhone-and-iPad).
 
-> ℹ️ The shared sources in `Sources/AmuleRemote` are listed **one by one** in `project.yml`: a new shared file is not compiled into the iOS/visionOS apps until you add it there. The SPM macOS target picks up the whole folder automatically.
+> ℹ️ The shared sources in `Sources/AmuleRemote` are listed **one by one** in `project.yml`: a new shared file is not compiled into the iOS/visionOS/tvOS apps until you add it there. The SPM macOS target picks up the whole folder automatically.
 
 ### Versioning
 
-Marketing version and build number are kept **aligned across all platforms** (`MARKETING_VERSION` / `CURRENT_PROJECT_VERSION` in every target of `project.yml`, and `CFBundleShortVersionString` / `CFBundleVersion` in the Mac bundle's `Info.plist`). Current: **1.3 (build 18)**. Release tags: `v1.3-build18`.
+Marketing version and build number are kept **aligned across all platforms** (`MARKETING_VERSION` / `CURRENT_PROJECT_VERSION` in every target of `project.yml`, and `CFBundleShortVersionString` / `CFBundleVersion` in the Mac bundle's `Info.plist`). Current: **1.4 (build 19)**. Release tags: `v1.4-build19`.
 
 ## Signing and notarization (release process)
 
@@ -90,7 +90,7 @@ The cask lives in the [sidimam/homebrew-tap](https://github.com/sidimam/homebrew
 ```
 aMuleRemote/
 ├── Package.swift                 # macOS target (SPM)
-├── project.yml                   # XcodeGen spec: iOS, Watch, Vision and Mac App Store targets
+├── project.yml                   # XcodeGen spec: iOS, Watch, Vision, TV and Mac App Store targets
 ├── Localizable.xcstrings         # string catalog, 7 languages (keys are the Italian strings)
 ├── Sources/AmuleRemote/          # SHARED CODE (macOS + iOS + visionOS)
 │   ├── ECCodes.swift             # EC protocol constants

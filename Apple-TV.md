@@ -6,6 +6,10 @@ Since version 1.3 aMule Remote runs natively on **Apple TV** (tvOS 17 or later, 
 
 Open the **App Store** on the Apple TV and search for *aMule Remote*, or find it in *Purchased* if you already have the iPhone/iPad/Mac app (universal purchase).
 
+## First launch
+
+Version 1.4 opens with a short **guided introduction**: the sections, the Siri Remote gestures, the demo mode, then **iCloud sync** — if a backup of your server profiles exists in your iCloud account the app offers to **restore** it right there — and a last page about notifications (informational only on tvOS). You can skip it and replay it later from *Settings → About → Show the introduction again*.
+
 ## Connecting without typing
 
 Typing on a TV is slow, so the app avoids it wherever possible:
@@ -14,17 +18,17 @@ Typing on a TV is slow, so the app avoids it wherever possible:
 2. Open aMule Remote on the Apple TV: the connection screen shows **Restore N server profiles from iCloud**. Select it — profiles and passwords (iCloud Keychain) arrive, and the focus jumps to **Connect**.
 3. Turn on **Connect automatically at launch** once: from then on the app opens straight into the transfers.
 
-If you prefer to type: the **host** field uses the URL keyboard, the **port** the numeric one, and the **password** field has the eye toggle. With an iPhone nearby, iOS shows the **"Apple TV Keyboard"** notification — type on the phone, or dictate with Siri by holding the microphone button.
+If you prefer to type: the **host** field uses the URL keyboard, the **port** the numeric one, and the **password** field has the eye toggle. With an iPhone nearby, iOS shows the **"Apple TV Keyboard"** notification — type on the phone, or dictate with Siri by holding the microphone button. Since 1.4 these fields keep the keyboard's provisional text correctly (in 1.3 each new character could replace the previous one).
 
 ## Sections
 
 | Tab | What you can do |
 |---|---|
 | **Transfers** | Download queue with progress bar (colored by state), speed, sources, priority, ETA. Select a row → **Resume / Pause / Stop / Priority… / Delete**. Press **Play/Pause** on the Siri Remote to pause or resume the highlighted download. Buttons at the top: **Add eD2k link**, **Pause all / Resume all**, **Remove completed**. |
-| **Search** | Native tvOS search bar (on-screen keyboard, dictation, iPhone keyboard), **Local / Global (server)** switch, progress bar and **Stop**. Results already in your transfers are red, already downloaded files are green. Select a result → **Download**. |
+| **Search** | Search field with a **Search** button (on-screen keyboard, dictation, iPhone keyboard — fixed in 1.4), **Local / Global (server)** switch, progress bar and **Stop**. Results already in your transfers are red, already downloaded files are green. Select a result → **Download**. |
 | **Servers** | Server list with users, files and ping; select a server → **Connect / Remove**. Buttons for eD2k connect/disconnect, Kad start/stop and reload. |
 | **Statistics** | Speeds, limits, networks, transfers and the aMule server version, same sections as the other platforms. |
-| **Settings** | Active profile, appearance, language, **Sync profiles with iCloud**, Disconnect, **About** (version, author, MIT license, wiki, report a problem, privacy — shown as text, since the Apple TV has no browser). |
+| **Settings** | Active profile, appearance, language, **App color** *(1.4)*, **Sync profiles with iCloud**, Disconnect, **About** (version, author, MIT license, wiki, report a problem, privacy — shown as text, since the Apple TV has no browser — and **Show the introduction again**). |
 
 ## Offline mode
 
@@ -32,9 +36,9 @@ When you leave the app (Home button, another app) the connection is closed and t
 
 ## What is not on the Apple TV
 
-- **Notifications**: tvOS shows no banners to apps, so the notification settings are not offered.
+- **Notifications**: tvOS shows no banners to apps, so the *Notifications* row is not offered (the introduction only explains them).
 - **Face ID / Touch ID lock**, **Shared files**, the **remote amule.conf editor** and the **Server log** stay on the other platforms.
-- **App-icon quick actions** do not exist on tvOS; the Top Shelf shows the app artwork.
+- **App-icon quick actions** do not exist on tvOS; the Top Shelf shows the app artwork. **Siri and Shortcuts** actions, however, are available on tvOS since 1.4 (status, speeds, pause/resume, add link, search, eD2k/Kad controls).
 
 ## Demo mode
 

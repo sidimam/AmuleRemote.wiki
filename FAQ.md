@@ -10,7 +10,11 @@ Three ways: the notarized **DMG** from the [Releases](https://github.com/sidimam
 
 ## Notifications don't arrive
 
-Notifications must be turned on in the app first: *More → Notifications* (iOS/iPadOS/visionOS) or *Settings ⌘, → Notifications* (Mac). Turning the master switch on asks the system for permission and sends a test notification. If the permission was denied earlier, enable it in the system Settings (iOS: *Settings → aMule Remote → Notifications*; Mac: *System Settings → Notifications → aMule Remote*). eD2k/Kad disconnection alerts are sent only when the server's **auto-reconnect** is off — if amuled reconnects by itself there is nothing to report. On iOS, background checks depend on Background App Refresh and never run more often than every 15 minutes.
+Since 1.4 the app has no notification switches of its own: it asks for the system permission once (in the guided introduction, or when you select the **Notifications ›** row in the app settings) and then sends every useful alert — download started/completed, server unreachable/reachable again, connection lost, eD2k/Kad drops and reconnections. If nothing arrives, check the state shown next to **Notifications** in the app settings: *Not requested* → select the row to get the system prompt; *Off* → the permission was denied, select the row to jump to the system Settings and allow it (iOS: *Settings → aMule Remote → Notifications*; Mac: *System Settings → Notifications → aMule Remote*); *Summary* → on iPhone/iPad the alerts are grouped in the **Scheduled Summary**, change it there if you want them immediately. eD2k/Kad disconnection alerts are sent only when the server's **auto-reconnect** is off — if amuled reconnects by itself there is nothing to report. On iOS, background checks depend on Background App Refresh and never run more often than every 15 minutes; Apple TV shows no notifications to apps.
+
+## How do I see the introduction (walkthrough) again?
+
+*More → About → Show the introduction again* (iPhone, iPad, Vision Pro), *Settings ⌘, → About* (Mac) or *Settings → About* (Apple TV). The introduction also offers the iCloud backup restore and the notification consent, so it is the quickest way to set up a new device.
 
 ## The app connects but I see no downloads / servers / preferences
 
@@ -56,7 +60,15 @@ Turn on *Sync profiles with iCloud* in the app settings on one device: the profi
 
 ## Where are the quick actions?
 
-Long-press the app icon on iPhone/iPad (Add eD2k link, Pause all, Resume all, Search). On the Mac right-click the Dock icon while the app is running, or use the **Transfers** menu (⌘L, ⌥⌘P, ⌥⌘R). Apple Vision Pro and Apple TV have no icon menu — use Siri / Shortcuts.
+Long-press the app icon on iPhone/iPad (Add eD2k link, Pause all, Resume all, Search). On the Mac right-click the Dock icon while the app is running, or use the **Transfers** menu (⌘L add link, ⇧⌘L add links from the Clipboard, ⌥⌘P pause all, ⌥⌘R resume all). Apple Vision Pro and Apple TV have no icon menu — use Siri / Shortcuts, which since 1.4 are available on every platform (see below).
+
+## Which Shortcuts / Siri actions exist?
+
+Open the **Shortcuts** app and search for *aMule Remote*: status, download and upload speed, number of queued downloads, status / pause / resume / priority of a single download (by name), pause all, resume all, remove completed, add eD2k link(s), search files, connect / disconnect the eD2k server, start / stop Kad. They connect to your default server profile on their own, so they work with the app closed — on iPhone, iPad, Mac, Vision Pro and Apple TV.
+
+## Can I paste several eD2k links at once?
+
+Yes. In the *Add eD2k link* sheet paste a list (one per line) or any text that contains the links — the app extracts every `ed2k://|file|…` link, tells you how many it found and queues them all. The **Paste** button reads the clipboard without the permission prompt; on the Mac the sheet pre-fills from the clipboard. A download's eD2k link can be shared to Notes, Messages or Mail from its context menu (**Share eD2k link**).
 
 ## Completed files disappear from the list
 
@@ -68,7 +80,11 @@ That's a **server** configuration matter, not the app's: check the paths in *aMu
 
 ## The app icon didn't change color
 
-The color applies to iPhone, iPad and Apple Vision Pro (iOS 16+), and to the Mac Dock icon while the app is running. Apple Watch always shows the original icon: watchOS offers no API for alternate icons. On the Mac, the icon shown in the Finder/Applications folder stays the original too.
+Since 1.4 the setting is called **App color** and always tints the interface (buttons, links, toggles, selected tab) on every platform. The *icon* changes on iPhone, iPad and Apple Vision Pro (iOS 16+), and the Mac Dock icon follows while the app is running. Apple Watch always shows the original icon: watchOS offers no API for alternate icons. On the Mac, the icon shown in the Finder/Applications folder stays the original too; on Apple TV the icon never changes (only the colors do).
+
+## On Apple TV the keyboard replaces the character I just typed
+
+Fixed in 1.4. The connection form, the *Add link* sheet and the search field now use a native text field that keeps the provisional text of the iPhone *Apple TV Keyboard* (and of dictation) until you finish editing. If you still see it, make sure the Apple TV app is at version 1.4 or later.
 
 ## The iOS app expires after a few days
 
