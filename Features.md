@@ -2,9 +2,9 @@
 
 > Release-by-release history: [CHANGELOG.md](https://github.com/sidimam/AmuleRemote/blob/main/CHANGELOG.md) · [GitHub Releases](https://github.com/sidimam/AmuleRemote/releases)
 
-## What's new in version 1.4 (build 20)
+## What's new in version 1.4 / 1.4.1 (build 21)
 
-> **Build 20** (same day) replaces build 19 on every platform: the Apple TV build of 1.3 and of build 19 shipped without the iCloud entitlements, so sync and backup restore never worked on tvOS; the walkthrough's iCloud backup search is now more patient (about 30 s, *Search again* button); the Apple TV color picker shows real color dots.
+> **1.4.1 (build 21)**, same day, replaces 1.4 on every platform (Apple had already approved 1.4 on Apple TV and Vision Pro, so the fixed build needed a new version number): the Apple TV build of 1.3 and of build 19 shipped without the iCloud entitlements, so sync and backup restore never worked on tvOS; the walkthrough's iCloud backup search is now more patient (about 30 s, *Search again* button); the Apple TV color picker shows real color dots.
 
 - **Guided introduction (walkthrough)** — at the first launch after the update every platform (iPhone, iPad, Mac, Apple Vision Pro, Apple TV) shows a short presentation: what the app is, transfers and search, server profiles and Offline mode, the quick actions of that platform (icon menu, Dock/menus/shortcuts, Siri Remote), the demo mode, then two setup pages — **iCloud sync** and **notifications**. *Skip* is always available; you can replay it from *About → Show the introduction again*.
 - **iCloud backup found → Restore** — the iCloud page of the walkthrough looks for an existing backup (a few seconds, with retries) and, if it finds one, shows *Found a backup with N server profiles (last updated …)* with a **Restore from iCloud** button: profiles and passwords (iCloud Keychain) land on the new device without typing anything. The backup is **one for all platforms** — iPhone, iPad, Mac (DMG, Homebrew and Mac App Store), Vision Pro and Apple TV share the same iCloud Key-Value store and keychain access group. With no backup the page offers **Turn on iCloud sync**; either way you can enable it later from the app settings.

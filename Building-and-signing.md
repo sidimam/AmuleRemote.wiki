@@ -22,7 +22,7 @@ The last line applies an **ad-hoc signature**, fine for local use. The builds pu
 
 ### Exporting for the App Store
 
-`xcodebuild -exportArchive` with `signingStyle: automatic` needs an Apple Account signed in to Xcode (Xcode → Settings → Apple Accounts): without it the export fails with *No Accounts*, and an App Store Connect API key only works for cloud signing if it has the *Access to Cloud Managed Distribution Certificate* permission. Alternative that needs neither: manual signing with a local *Apple Distribution* certificate and App Store provisioning profiles created in the developer portal (`signingStyle: manual`, `provisioningProfiles` per bundle id, `installerSigningCertificate` for the Mac package). The tvOS archive must be **signed at archive time** (manual signing with the App Store profile works without a registered Apple TV): an archive built with `CODE_SIGNING_ALLOWED=NO` and signed only at export loses the entitlements of `SupportFiles/TV.entitlements` (iCloud KVS, keychain groups) — this is what happened to the tvOS builds of 1.3 and 1.4 build 19. Verify every exported app with `codesign -d --entitlements :- "Payload/aMule Remote.app"` before uploading. On the Mac side, strip cloud-drive extended attributes with `xattr -cr` before `codesign`.
+`xcodebuild -exportArchive` with `signingStyle: automatic` needs an Apple Account signed in to Xcode (Xcode → Settings → Apple Accounts): without it the export fails with *No Accounts*, and an App Store Connect API key only works for cloud signing if it has the *Access to Cloud Managed Distribution Certificate* permission. Alternative that needs neither: manual signing with a local *Apple Distribution* certificate and App Store provisioning profiles created in the developer portal (`signingStyle: manual`, `provisioningProfiles` per bundle id, `installerSigningCertificate` for the Mac package). The tvOS archive must be **signed at archive time** (manual signing with the App Store profile works without a registered Apple TV): an archive built with `CODE_SIGNING_ALLOWED=NO` and signed only at export loses the entitlements of `SupportFiles/TV.entitlements` (iCloud KVS, keychain groups) — this is what happened to the tvOS builds of 1.3 and 1.4. Verify every exported app with `codesign -d --entitlements :- "Payload/aMule Remote.app"` before uploading. On the Mac side, strip cloud-drive extended attributes with `xattr -cr` before `codesign`.
 
 ## iOS / iPadOS, watchOS, visionOS, Mac App Store
 
@@ -52,7 +52,7 @@ See [Installing on iPhone and iPad](Installing-on-iPhone-and-iPad).
 
 ### Versioning
 
-Marketing version and build number are kept **aligned across all platforms** (`MARKETING_VERSION` / `CURRENT_PROJECT_VERSION` in every target of `project.yml`, and `CFBundleShortVersionString` / `CFBundleVersion` in the Mac bundle's `Info.plist`). Current: **1.4 (build 20)**. Release tags: `v1.4-build20`.
+Marketing version and build number are kept **aligned across all platforms** (`MARKETING_VERSION` / `CURRENT_PROJECT_VERSION` in every target of `project.yml`, and `CFBundleShortVersionString` / `CFBundleVersion` in the Mac bundle's `Info.plist`). Current: **1.4.1 (build 21)**. Release tags: `v1.4.1-build21`.
 
 ## Signing and notarization (release process)
 
