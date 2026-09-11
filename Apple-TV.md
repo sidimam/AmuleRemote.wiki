@@ -8,7 +8,7 @@ Open the **App Store** on the Apple TV and search for *aMule Remote*, or find it
 
 ## First launch
 
-Version 1.4 opens with a short **guided introduction**: the sections, the Siri Remote gestures, the demo mode, then **iCloud sync** — if a backup of your server profiles exists in your iCloud account the app offers to **restore** it right there — and a last page about notifications (informational only on tvOS). You can skip it and replay it later from *Settings → About → Show the introduction again*.
+Version 1.4 (build 20 or later — build 19 and 1.3 shipped without the iCloud entitlements on tvOS, so sync did not work there) opens with a short **guided introduction**: the sections, the Siri Remote gestures, the demo mode, then **iCloud sync** — if a backup of your server profiles exists in your iCloud account the app offers to **restore** it right there — and a last page about notifications (informational only on tvOS). You can skip it and replay it later from *Settings → About → Show the introduction again*.
 
 ## Connecting without typing
 
