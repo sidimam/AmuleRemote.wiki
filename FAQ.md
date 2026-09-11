@@ -64,7 +64,7 @@ Long-press the app icon on iPhone/iPad (Add eD2k link, Pause all, Resume all, Se
 
 ## Which Shortcuts / Siri actions exist?
 
-Open the **Shortcuts** app and search for *aMule Remote*: status, download and upload speed, number of queued downloads, status / pause / resume / priority of a single download (by name), pause all, resume all, remove completed, add eD2k link(s), search files, connect / disconnect the eD2k server, start / stop Kad. They connect to your default server profile on their own, so they work with the app closed — on iPhone, iPad, Mac, Vision Pro and Apple TV.
+Open the **Shortcuts** app and search for *aMule Remote*: status, download and upload speed, number of queued downloads, status / pause / resume / priority of a single download (by name), pause all, resume all, remove completed, add eD2k link(s), search files, connect / disconnect the eD2k server, start / stop Kad. They connect to your default server profile on their own, so they work with the app closed — on iPhone, iPad, Mac (Mac App Store build), Vision Pro and Apple TV. The DMG/Homebrew build is compiled with SwiftPM, which does not export the App Intents metadata, so the Shortcuts app does not list them there.
 
 ## Can I paste several eD2k links at once?
 

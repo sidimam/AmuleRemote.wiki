@@ -12,9 +12,23 @@ The app does not download files to your device and contains no catalog of conten
   </a>
   &nbsp;&nbsp;
   <a href="https://apps.apple.com/app/amule-remote/id6800020841">
-    <img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download on the App Store" height="44">
+    <img src="https://tools.applemediaservices.com/api/badges/download-on-the-app-store/black/en-us?size=250x83" alt="Download on the App Store (iPhone, iPad, Mac, Apple Vision Pro, Apple TV)" height="44">
   </a>
 </p>
+<p align="center">
+  <a href="https://github.com/sidimam/AmuleRemote/releases/latest">
+    <img src="https://img.shields.io/github/v/release/sidimam/AmuleRemote?label=latest%20release&style=flat-square" alt="Latest release">
+  </a>
+  &nbsp;
+  <a href="https://github.com/sidimam/homebrew-tap">
+    <img src="https://img.shields.io/badge/Homebrew-sidimam%2Ftap%2Famule--remote-fbb040?style=flat-square&logo=homebrew&logoColor=white" alt="Homebrew cask">
+  </a>
+  &nbsp;
+  <a href="https://github.com/sidimam/AmuleRemote/blob/main/CHANGELOG.md">
+    <img src="https://img.shields.io/badge/What's_new-CHANGELOG-green?style=flat-square" alt="What's new">
+  </a>
+</p>
+
 
 ## Wiki index
 
