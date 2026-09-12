@@ -2,7 +2,9 @@
 
 > Release-by-release history: [CHANGELOG.md](https://github.com/sidimam/AmuleRemote/blob/main/CHANGELOG.md) · [GitHub Releases](https://github.com/sidimam/AmuleRemote/releases)
 
-## What's new in version 1.4 / 1.4.1 (build 21)
+## What's new in version 1.4 / 1.4.1 / 1.4.2 (build 22)
+
+> **1.4.2 (build 22, 12 Sep 2026)**: on Apple TV the *Restore from iCloud* button is now reachable with the remote (focus sections in the walkthrough) and the password field opens the keyboard (it is alone in its row, with a *Show password* row); on iPhone/iPad/Vision Pro the *Download* and *Connect to…* dialogs are anchored to the tapped row; every text follows the device's text size (no fixed font sizes left); singular “one server profile”.
 
 > **1.4.1 (build 21)**, same day, replaces 1.4 on every platform (Apple had already approved 1.4 on Apple TV and Vision Pro, so the fixed build needed a new version number): the Apple TV build of 1.3 and of build 19 shipped without the iCloud entitlements, so sync and backup restore never worked on tvOS; the walkthrough's iCloud backup search is now more patient (about 30 s, *Search again* button); the Apple TV color picker shows real color dots.
 

@@ -1,5 +1,7 @@
 # Building and signing
 
+> Build from a **local clone** on the internal disk (e.g. `~/Documents/aMuleRemote-work`), not from a cloud-synced folder: file providers such as Google Drive can block `xcodebuild` in `NSFileCoordinator` and make builds extremely slow.
+
 ## macOS (Swift Package)
 
 Requires the Xcode **Command Line Tools** (Swift 5.9+).
@@ -52,7 +54,7 @@ See [Installing on iPhone and iPad](Installing-on-iPhone-and-iPad).
 
 ### Versioning
 
-Marketing version and build number are kept **aligned across all platforms** (`MARKETING_VERSION` / `CURRENT_PROJECT_VERSION` in every target of `project.yml`, and `CFBundleShortVersionString` / `CFBundleVersion` in the Mac bundle's `Info.plist`). Current: **1.4.1 (build 21)**. Release tags: `v1.4.1-build21`.
+Marketing version and build number are kept **aligned across all platforms** (`MARKETING_VERSION` / `CURRENT_PROJECT_VERSION` in every target of `project.yml`, and `CFBundleShortVersionString` / `CFBundleVersion` in the Mac bundle's `Info.plist`). Current: **1.4.2 (build 22)**. Release tags: `v1.4.2-build22`.
 
 ## Signing and notarization (release process)
 

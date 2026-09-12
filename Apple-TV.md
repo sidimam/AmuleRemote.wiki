@@ -8,7 +8,7 @@ Open the **App Store** on the Apple TV and search for *aMule Remote*, or find it
 
 ## First launch
 
-Version 1.4.1 or later (1.4 and 1.3 shipped without the iCloud entitlements on tvOS, so sync did not work there) opens with a short **guided introduction**: the sections, the Siri Remote gestures, the demo mode, then **iCloud sync** — if a backup of your server profiles exists in your iCloud account the app offers to **restore** it right there — and a last page about notifications (informational only on tvOS). You can skip it and replay it later from *Settings → About → Show the introduction again*.
+Version 1.4.2 or later (1.4 and 1.3 shipped without the iCloud entitlements on tvOS, and in 1.4.1 the *Restore* button could not be reached with the remote) opens with a short **guided introduction**: the sections, the Siri Remote gestures, the demo mode, then **iCloud sync** — if a backup of your server profiles exists in your iCloud account the app offers to **restore** it right there — and a last page about notifications (informational only on tvOS). You can skip it and replay it later from *Settings → About → Show the introduction again*.
 
 ## Connecting without typing
 
@@ -18,7 +18,7 @@ Typing on a TV is slow, so the app avoids it wherever possible:
 2. Open aMule Remote on the Apple TV: the connection screen shows **Restore N server profiles from iCloud**. Select it — profiles and passwords (iCloud Keychain) arrive, and the focus jumps to **Connect**.
 3. Turn on **Connect automatically at launch** once: from then on the app opens straight into the transfers.
 
-If you prefer to type: the **host** field uses the URL keyboard, the **port** the numeric one, and the **password** field has the eye toggle. With an iPhone nearby, iOS shows the **"Apple TV Keyboard"** notification — type on the phone, or dictate with Siri by holding the microphone button. Since 1.4 these fields keep the keyboard's provisional text correctly (in 1.3 each new character could replace the previous one).
+If you prefer to type: the **host** field uses the URL keyboard, the **port** the numeric one, and the **password** field is followed by a **Show password** row (since 1.4.2; in 1.4.1 the eye button in the same row swallowed the select press and the keyboard never opened). With an iPhone nearby, iOS shows the **"Apple TV Keyboard"** notification — type on the phone, or dictate with Siri by holding the microphone button. Since 1.4 these fields keep the keyboard's provisional text correctly (in 1.3 each new character could replace the previous one).
 
 ## Sections
 

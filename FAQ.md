@@ -56,7 +56,7 @@ Since 1.3 the app no longer disconnects you after the idle period: it closes the
 
 ## How does iCloud sync work? Do I have to type the password on every device?
 
-On Apple TV make sure the app is at **1.4.1 or later**: earlier tvOS builds were shipped without the iCloud entitlements and could not sync. If the walkthrough says *No backup on iCloud* although another device has sync on, wait a few seconds and use **Search again**; iCloud delivers the data asynchronously after an install, and the device must use the same iCloud account.
+On Apple TV make sure the app is at **1.4.2 or later**: earlier tvOS builds were shipped without the iCloud entitlements and could not sync. If the walkthrough says *No backup on iCloud* although another device has sync on, wait a few seconds and use **Search again**; iCloud delivers the data asynchronously after an install, and the device must use the same iCloud account.
 
 Turn on *Sync profiles with iCloud* in the app settings on one device: the profiles go to your iCloud account and the passwords to your **iCloud Keychain** (make sure iCloud Keychain is on in the system settings of each device, otherwise only the profiles arrive and you will be asked for the password once). On the other devices the connection screen offers **Restore N profiles from iCloud**. The sync is optional and can be turned off at any time; nothing is sent to the developer. It works on every official build (App Store, DMG, Homebrew); if the switch is greyed out you are running an unsigned local build.
 
@@ -83,6 +83,10 @@ That's a **server** configuration matter, not the app's: check the paths in *aMu
 ## The app icon didn't change color
 
 Since 1.4 the setting is called **App color** and always tints the interface (buttons, links, toggles, selected tab) on every platform. The *icon* changes on iPhone, iPad and Apple Vision Pro (iOS 16+), and the Mac Dock icon follows while the app is running. Apple Watch always shows the original icon: watchOS offers no API for alternate icons. On the Mac, the icon shown in the Finder/Applications folder stays the original too; on Apple TV the icon never changes (only the colors do).
+
+## On Apple TV I cannot select «Restore from iCloud» or type the password
+
+Fixed in 1.4.2: the walkthrough buttons are now reachable with the remote and the password field opens the keyboard (show/hide password moved to its own row). Update the Apple TV app from the App Store and reopen it.
 
 ## On Apple TV the keyboard replaces the character I just typed
 
