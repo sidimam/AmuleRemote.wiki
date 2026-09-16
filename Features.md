@@ -2,7 +2,9 @@
 
 > Release-by-release history: [CHANGELOG.md](https://github.com/sidimam/AmuleRemote/blob/main/CHANGELOG.md) · [GitHub Releases](https://github.com/sidimam/AmuleRemote/releases)
 
-## What's new in version 1.4 / 1.4.1 / 1.4.2 (build 22)
+## What's new in version 1.4 / 1.4.1 / 1.4.2 / 1.4.3 (build 23)
+
+> **1.4.3 (build 23, 16 Sep 2026)**: maintenance release built with **Xcode 27** and the 27.0 SDKs (iOS/iPadOS 27, macOS 27, tvOS 27, visionOS 27, watchOS 27), verified on the new simulators — iPhone 18 Pro / Pro Max, iPhone 17e, iPhone Air, iPad Pro 13-inch (M5), Apple TV 4K (3rd generation), Apple Watch Series 12, Apple Vision Pro; the *Notifications* row handles the new *ephemeral* permission state and the EC connection / connection-test code was hardened for Swift 6 (no behaviour change). Xcode 27.0 still ships no iPhone Duo simulator.
 
 > **1.4.2 (build 22, 12 Sep 2026)**: on Apple TV the *Restore from iCloud* button is now reachable with the remote (focus sections in the walkthrough) and the password field opens the keyboard (it is alone in its row, with a *Show password* row); on iPhone/iPad/Vision Pro the *Download* and *Connect to…* dialogs are anchored to the tapped row; every text follows the device's text size (no fixed font sizes left); singular “one server profile”.
 
@@ -16,7 +18,7 @@
 - **Clipboard and sharing** — the *Add eD2k link* sheet (iPhone, iPad, Vision Pro, Mac) takes **several links at once**: paste a list, one per line, or any text that contains them (a web page, a Notes entry, a message) and the app extracts the `ed2k://|file|…` links, shows how many it found and queues them all. A native **Paste** button avoids the clipboard permission prompt; on the Mac the sheet pre-fills from the clipboard and the Dock menu / Transfers menu get **Add links from the Clipboard** (⇧⌘L). Downloads can be **shared as eD2k links** (context menu and selection bar) to Notes, Messages, Mail or any share target.
 - **Apple TV keyboard fixed** — typing with the Siri Remote or the iPhone *Apple TV Keyboard* no longer replaces the previous character or bounces the cursor: the connection form, the *Add link* sheet and the search field now use a native text field that keeps the keyboard's provisional text and commits it when editing ends (the system search bar was replaced by a field with a **Search** button).
 - **Legibility on Apple TV** — the action buttons at the top of Transfers and Servers keep a readable label with the tinted look.
-- **iPhone Duo** — the layouts are adaptive (no fixed frames, no device checks) and were reviewed on every iPhone/iPad simulator available in Xcode 26.6; no dedicated iPhone Duo simulator exists yet, so nothing device-specific was added — the app follows the system's size classes on the new form factor.
+- **iPhone Duo** — the layouts are adaptive (no fixed frames, no device checks) and were reviewed on every iPhone/iPad simulator available in Xcode 27.0 (iOS 27); no dedicated iPhone Duo simulator exists yet, so nothing device-specific was added — the app follows the system's size classes on the new form factor.
 
 ## Version 1.3 (build 18)
 

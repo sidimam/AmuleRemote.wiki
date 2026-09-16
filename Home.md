@@ -34,7 +34,7 @@ The app does not download files to your device and contains no catalog of conten
 
 - **[📥 Download](Download)** — get the app for Mac (DMG, Homebrew, Mac App Store), iPhone/iPad, Apple Vision Pro and Apple TV
 - **[Server setup](Server-setup)** — how to enable External Connections on `amuled` (including Unraid/Docker)
-- **[Features](Features)** — everything you can do, and what's new in 1.4
+- **[Features](Features)** — everything you can do, and what's new in 1.4.x (1.4.3 built with Xcode 27)
 - **[Apple TV](Apple-TV)** — the tvOS app and how to use it with the Siri Remote
 - **[Building and signing](Building-and-signing)** — how to build the apps from source
 - **[Installing on iPhone and iPad](Installing-on-iPhone-and-iPad)** — via Xcode or TestFlight

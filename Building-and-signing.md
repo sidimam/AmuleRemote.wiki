@@ -28,7 +28,7 @@ The last line applies an **ad-hoc signature**, fine for local use. The builds pu
 
 ## iOS / iPadOS, watchOS, visionOS, Mac App Store
 
-Requires the **full Xcode** (free from the Mac App Store).
+Requires the **full Xcode** (free from the Mac App Store). Release 1.4.3 (build 23) is built with **Xcode 27.0** and the 27.0 SDKs; Xcode 26.x still builds the project (deployment targets are unchanged: iOS/tvOS 17, macOS 14, watchOS 10).
 
 The Xcode project is generated from `project.yml` with [XcodeGen](https://github.com/yonaskolb/XcodeGen):
 
