@@ -2,6 +2,19 @@
 
 > Release-by-release history: [CHANGELOG.md](https://github.com/sidimam/AmuleRemote/blob/main/CHANGELOG.md) · [GitHub Releases](https://github.com/sidimam/AmuleRemote/releases)
 
+## What's new in version 1.5 (build 25)
+
+> **1.5 (build 25, 21 Oct 2026)**
+
+- **iPhone Duo** — hinge-aware layouts: closed, the classic tab bar on the outer display (iOS 27 moves the status column and the tab bar to the right edge, like Apple's own apps); **half-open on a table**, the content stays above the fold and a **control deck** appears below it (section switcher, speeds and networks, search field, *Add eD2k link*, *Pause all*, *Resume all*, *Connect/Disconnect*); **fully open**, and on iPad, a **two-column layout** with the sections in a sidebar and the speeds at its bottom. The hinge is read with `UIHingeInteraction` (iOS 27.1+); older systems and other devices never see the deck.
+- **Server lists (server.met)** — *More → Server lists* (iPhone/iPad/Vision Pro), *Settings ⌘, → Server lists* (Mac), *Settings → Connection* (Apple TV): a curated catalog of trusted sources published on GitHub Pages (`docs/server-lists.json`, bundled fallback), **your own URLs** (any server.met or server.met.gz you find on the web, remembered under *My sources*), download and parsing done by the app, a preview with selection, **Import into aMule** (EC add-server, with optional *Replace the current list*) or **Let the server download the list** (EC update-from-URL, needs web access on the aMule host). Sources verified on 21 Oct 2026: PeeRates, Gruk.org, server-met.de; emule-security.org and shortypower.dyndns.org are behind a bot challenge and were left out.
+- **Continuity** — Handoff between iPhone, iPad, Mac and Vision Pro of the current section, the active search and the server profile (the Handoff icon appears in the Dock / App Switcher of the other device); the latest search is also shared through iCloud and offered as **Continue the search “…” from <device>** at the top of the Search view, Apple TV included.
+- **Share Extension “Add to aMule Remote”** (iOS/iPadOS and Mac App Store) — share text, a link or a web page from Notes, Safari, Messages, Mail…: the extension extracts every `ed2k://` link, shows them and queues them on the current server profile with a one-shot EC connection, app closed or not.
+- **Control Center and Action button** (iOS 18+) — three controls: *aMule: pause all*, *aMule: resume all*, *aMule: add link* (opens the app on the *Add link* sheet). **Speed widget** for the Home Screen, Lock Screen and StandBy: download/upload speed, active and queued downloads, eD2k/Kad state, refreshed about every 15 minutes.
+- **iCloud backup of the app settings** — appearance, language, offline timeout and app color travel with the server profiles when iCloud sync is on (the most recent change wins).
+- **Walkthrough only on a fresh installation** — an update of an app with a server already configured never shows the introduction again; replay it from *About*.
+- Apple TV uses the generated launch screen; 59 new localized strings.
+
 ## What's new in version 1.4 / 1.4.1 / 1.4.2 / 1.4.3 / 1.4.4 (build 24)
 
 > **1.4.4 (build 24, 30 Sep 2026)**: **Liquid Glass app icon** — an Icon Composer document with the mule as a translucent glass layer over the colored background, one per app color (green, blue, red, orange, purple, teal, graphite), rendered by iOS/iPadOS 26+, macOS 26+ (Mac App Store and DMG/Homebrew) and watchOS 26+ with the automatic dark, clear and tinted variants; iOS 17/18 and macOS 14/15 keep the flat icon. Layouts reviewed for the **iPhone Duo** at its logical sizes (see below).
@@ -21,7 +34,7 @@
 - **Clipboard and sharing** — the *Add eD2k link* sheet (iPhone, iPad, Vision Pro, Mac) takes **several links at once**: paste a list, one per line, or any text that contains them (a web page, a Notes entry, a message) and the app extracts the `ed2k://|file|…` links, shows how many it found and queues them all. A native **Paste** button avoids the clipboard permission prompt; on the Mac the sheet pre-fills from the clipboard and the Dock menu / Transfers menu get **Add links from the Clipboard** (⇧⌘L). Downloads can be **shared as eD2k links** (context menu and selection bar) to Notes, Messages, Mail or any share target.
 - **Apple TV keyboard fixed** — typing with the Siri Remote or the iPhone *Apple TV Keyboard* no longer replaces the previous character or bounces the cursor: the connection form, the *Add link* sheet and the search field now use a native text field that keeps the keyboard's provisional text and commits it when editing ends (the system search bar was replaced by a field with a **Search** button).
 - **Legibility on Apple TV** — the action buttons at the top of Transfers and Servers keep a readable label with the tinted look.
-- **iPhone Duo** *(reviewed again in 1.4.4)* — the layouts are adaptive (no fixed frames, no device checks) and were reviewed at the Duo's logical sizes: outer display 466×678 pt (a compact iPhone layout) and inner display 669×951 pt (a near-square regular-width layout, checked on the iPad mini simulator). Xcode 27.2 beta 2 ships the *iPhone Duo* device type, but its iOS 27.2 runtime marks it as unsupported, so the simulator cannot be created yet; nothing device-specific was added — the app follows the system's size classes when the phone is opened or closed.
+- **iPhone Duo** *(1.4.4, superseded by the hinge-aware layouts of 1.5)* — the layouts are adaptive and were reviewed at the Duo's logical sizes (outer 466×678 pt, inner 669×951 pt).
 
 ## Version 1.3 (build 18)
 
