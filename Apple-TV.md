@@ -43,3 +43,8 @@ When you leave the app (Home button, another app) the connection is closed and t
 ## Demo mode
 
 Select **Try the demo mode** under the Connect button (or use `DEMO` / `DEMO`) to explore the TV interface with sample data, without a server.
+
+## Server lists and Continuity (1.5)
+
+- **Settings → Connection → Server lists (server.met)**: the curated sources are downloaded and parsed by the app; open one, select the servers and *Import into aMule* (or *Let the server download the list*). Custom URLs are added from iPhone, iPad or Mac (typing addresses on the TV is not practical); once added they sync with your other devices through the same iCloud account.
+- **Continue the search**: when iCloud sync is on and you started a search on another device in the last two hours, the Search screen shows *Continue the search “…” from <device>* at the top. Apple TV does not receive Handoff, so this chip is the way the TV joins Continuity.

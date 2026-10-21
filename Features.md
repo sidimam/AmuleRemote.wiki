@@ -2,9 +2,9 @@
 
 > Release-by-release history: [CHANGELOG.md](https://github.com/sidimam/AmuleRemote/blob/main/CHANGELOG.md) · [GitHub Releases](https://github.com/sidimam/AmuleRemote/releases)
 
-## What's new in version 1.5 (build 25)
+## What's new in version 1.5 (build 26)
 
-> **1.5 (build 25, 21 Oct 2026)**
+> **1.5 (build 26, 21 Oct 2026)**
 
 - **iPhone Duo** — hinge-aware layouts: closed, the classic tab bar on the outer display (iOS 27 moves the status column and the tab bar to the right edge, like Apple's own apps); **half-open on a table**, the content stays above the fold and a **control deck** appears below it (section switcher, speeds and networks, search field, *Add eD2k link*, *Pause all*, *Resume all*, *Connect/Disconnect*); **fully open**, and on iPad, a **two-column layout** with the sections in a sidebar and the speeds at its bottom. The hinge is read with `UIHingeInteraction` (iOS 27.1+); older systems and other devices never see the deck.
 - **Server lists (server.met)** — *More → Server lists* (iPhone/iPad/Vision Pro), *Settings ⌘, → Server lists* (Mac), *Settings → Connection* (Apple TV): a curated catalog of trusted sources published on GitHub Pages (`docs/server-lists.json`, bundled fallback), **your own URLs** (any server.met or server.met.gz you find on the web, remembered under *My sources*), download and parsing done by the app, a preview with selection, **Import into aMule** (EC add-server, with optional *Replace the current list*) or **Let the server download the list** (EC update-from-URL, needs web access on the aMule host). Sources verified on 21 Oct 2026: PeeRates, Gruk.org, server-met.de; emule-security.org and shortypower.dyndns.org are behind a bot challenge and were left out.

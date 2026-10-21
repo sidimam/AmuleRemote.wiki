@@ -111,3 +111,15 @@ In Transfers the app shows each download's **age** ("Age" column on the Mac, "N 
 ## Is it safe to expose port 4712 to the Internet?
 
 **No.** The EC protocol is not encrypted. Use a **VPN** (WireGuard/Tailscale). See the security section in [Server setup](Server-setup).
+
+### Where do I get a reliable server.met?
+
+Since 1.5 the app has it built in: *More → Server lists* (iPhone/iPad/Vision Pro), *Settings ⌘, → Server lists* (Mac), *Settings → Connection* (Apple TV). The curated sources (verified on 21 Oct 2026: PeeRates, Gruk.org, server-met.de) are downloaded and parsed by the app, so you can check the servers before importing them; you can also paste any `server.met` or `server.met.gz` URL you find on the web under *My sources*. *Import into aMule* adds the servers through the EC protocol even if your aMule host has no web access; *Let the server download the list* passes the URL to aMule instead. Some historical sites (emule-security.org, shortypower.dyndns.org) sit behind a bot challenge and cannot be fetched by apps.
+
+### Why does the iPhone Duo show the controls under the content?
+
+When the iPhone Duo is half-open and resting on a table, the app (1.5) keeps the content above the fold and moves the controls (sections, status, search, add link, pause/resume all, connect) below it, like a small laptop. Fully open it switches to two columns; closed, to the classic tab bar. This needs iOS 27.1 or later; other devices never see this layout.
+
+### Can I share links to aMule Remote from other apps?
+
+Yes, from the App Store builds (iPhone/iPad and Mac App Store): in Notes, Safari, Messages or Mail choose *Share → Add to aMule Remote*; every `ed2k://` link in the shared text, URL or page is queued on your current server profile, even with the app closed. Open the app and connect once first, so the extension finds the server and its password.
