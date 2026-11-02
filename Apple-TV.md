@@ -15,7 +15,7 @@ Version 1.4.2 or later (1.4 and 1.3 shipped without the iCloud entitlements on t
 Typing on a TV is slow, so the app avoids it wherever possible:
 
 1. On your iPhone (or Mac App Store app) turn on **More → App settings → Sync profiles with iCloud**.
-2. Open aMule Remote on the Apple TV: the connection screen shows **Restore N server profiles from iCloud**. Select it — profiles and passwords (iCloud Keychain) arrive, and the focus jumps to **Connect**.
+2. Open aMule Remote on the Apple TV: the connection screen shows **Restore N server profiles from iCloud**. Select it — profiles arrive with their passwords (since 1.5.1 they travel inside the profile), and the focus jumps to **Connect**.
 3. Turn on **Connect automatically at launch** once: from then on the app opens straight into the transfers.
 
 If you prefer to type: the **host** field uses the URL keyboard, the **port** the numeric one, and the **password** field is followed by a **Show password** row (since 1.4.2; in 1.4.1 the eye button in the same row swallowed the select press and the keyboard never opened). With an iPhone nearby, iOS shows the **"Apple TV Keyboard"** notification — type on the phone, or dictate with Siri by holding the microphone button. Since 1.4 these fields keep the keyboard's provisional text correctly (in 1.3 each new character could replace the previous one).
