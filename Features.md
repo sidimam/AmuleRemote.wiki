@@ -1,6 +1,6 @@
 # Features
 
-> Release-by-release history: [CHANGELOG.md](https://github.com/sidimam/AmuleRemote/blob/main/CHANGELOG.md) · [GitHub Releases](https://github.com/sidimam/AmuleRemote/releases)
+> Release-by-release history: [changelog.md](https://github.com/sidimam/AmuleRemote/blob/main/changelog.md) · [GitHub Releases](https://github.com/sidimam/AmuleRemote/releases)
 
 ## What's new in version 1.5.1 (build 27)
 

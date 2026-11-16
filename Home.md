@@ -24,7 +24,7 @@ The app does not download files to your device and contains no catalog of conten
     <img src="https://img.shields.io/badge/Homebrew-sidimam%2Ftap%2Famule--remote-fbb040?style=flat-square&logo=homebrew&logoColor=white" alt="Homebrew cask">
   </a>
   &nbsp;
-  <a href="https://github.com/sidimam/AmuleRemote/blob/main/CHANGELOG.md">
+  <a href="https://github.com/sidimam/AmuleRemote/blob/main/changelog.md">
     <img src="https://img.shields.io/badge/What's_new-CHANGELOG-green?style=flat-square" alt="What's new">
   </a>
 </p>
