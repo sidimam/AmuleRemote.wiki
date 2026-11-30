@@ -2,6 +2,15 @@
 
 > Release-by-release history: [changelog.md](https://github.com/sidimam/AmuleRemote/blob/main/changelog.md) · [GitHub Releases](https://github.com/sidimam/AmuleRemote/releases)
 
+## What's new in version 1.5.2 (build 29)
+
+> **1.5.2 (build 29, 30 Nov 2026)**
+
+- **Explanations behind an (i) button** — the screens show short labels with SF Symbols; every explanation and warning (walkthrough, settings, profiles, server lists, diagnostics, connection) opens from the **info.circle** button next to the title: a popover on iPhone, iPad, Mac and Vision Pro, an *Info* row on Apple TV.
+- **Up-to-date wording** — server and password are kept in the server profile and, with iCloud sync on, travel with it (no more mentions of the Keychain).
+- Built with Xcode 27.2.
+- **New Developer ID certificate on the Mac** — the DMG and Homebrew app are signed with a certificate from Apple's *Developer ID Certification Authority (G2)*; the previous one expires on 1 February 2027. Nothing changes for you: update as usual.
+
 ## What's new in version 1.5.1 (build 27)
 
 > **1.5.1 (build 27, 2 Nov 2026)**

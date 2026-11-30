@@ -87,6 +87,8 @@ xcrun notarytool submit aMuleRemote-macOS.dmg --key AuthKey.p8 --key-id KEYID --
 xcrun stapler staple aMuleRemote-macOS.dmg
 ```
 
+**Developer ID G2 (since 1.5.2).** Apple now issues *Developer ID Application* certificates from the *Developer ID Certification Authority (G2)*; certificates from the older authority expire on 1 February 2027. Create the new one in the developer portal (only the Account Holder can; the API answers 403), then recreate the *Mac App Direct* provisioning profile on it. While both certificates exist they have **the same name**, so `codesign --sign "Developer ID Application: …"` is ambiguous: sign with the SHA-1 hash of the G2 certificate instead (`security find-identity -v -p codesigning` lists it). Check the result with `codesign -dvv "aMule Remote.app"`: the chain must show *Developer ID Certification Authority* with `OU=G2`.
+
 The DMG is attached to the GitHub release as `aMuleRemote-macOS.dmg` (always the same name, so the download buttons and the Homebrew cask point to `releases/latest`).
 
 ## Homebrew cask
