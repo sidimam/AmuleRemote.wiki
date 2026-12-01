@@ -4,7 +4,7 @@
 
 ## What's new in version 1.5.2 (build 29)
 
-> **1.5.2 (build 29, 30 Nov 2026)**
+> **1.5.2 (build 29, 30 Nov 2026; visionOS build 30, 1 Dec)**
 
 - **Explanations behind an (i) button** — the screens show short labels with SF Symbols; every explanation and warning (walkthrough, settings, profiles, server lists, diagnostics, connection) opens from the **info.circle** button next to the title: a popover on iPhone, iPad, Mac and Vision Pro, an *Info* row on Apple TV.
 - **Up-to-date wording** — server and password are kept in the server profile and, with iCloud sync on, travel with it (no more mentions of the Keychain).
