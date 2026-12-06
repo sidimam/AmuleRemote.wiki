@@ -2,12 +2,22 @@
 
 > Release-by-release history: [changelog.md](https://github.com/sidimam/AmuleRemote/blob/main/changelog.md) · [GitHub Releases](https://github.com/sidimam/AmuleRemote/releases)
 
+## What's new in version 1.5.3 (build 31)
+
+> **1.5.3 (build 31, 6 Dec 2026)** — security update
+
+- **Passwords only in the Keychain** — server passwords are no longer written in plain text to the app preferences or to iCloud. They live in the Keychain and, with iCloud sync on, travel through **iCloud Keychain**. At the first launch 1.5.3 moves the passwords saved by 1.5.1/1.5.2 into the Keychain and removes the plain-text copies.
+- **Encrypted iCloud configuration** — server profiles (without passwords), the default profile and the app settings sync as one file encrypted with **AES-GCM 256** (`Config/amule-config.enc` in the app's iCloud folder). Apple TV, which has no iCloud folders, reads the same encrypted copy from iCloud key-value storage. The key is kept in iCloud Keychain: **turn iCloud Keychain on** on every device that syncs. Until the key arrives on a device, Settings shows *Waiting for iCloud Keychain* and nothing is overwritten.
+- **Update every device** — devices still on 1.5.2 or earlier stop syncing until they update (their own profiles stay where they are).
+- **Siri, Shortcuts and Control Center actions that change the server** (pause/resume, priority, clear completed, add link, eD2k connect/disconnect, Kad) ask to unlock the device first.
+- **Unencrypted connection warning** — aMule's EC protocol is not encrypted. When the server address is reachable from the Internet the connection screen shows *Unencrypted connection*; its (i) explains the risk and suggests a VPN to your home network.
+
 ## What's new in version 1.5.2 (build 29)
 
 > **1.5.2 (build 29, 30 Nov 2026; visionOS build 30, 1 Dec)**
 
 - **Explanations behind an (i) button** — the screens show short labels with SF Symbols; every explanation and warning (walkthrough, settings, profiles, server lists, diagnostics, connection) opens from the **info.circle** button next to the title: a popover on iPhone, iPad, Mac and Vision Pro, an *Info* row on Apple TV.
-- **Up-to-date wording** — server and password are kept in the server profile and, with iCloud sync on, travel with it (no more mentions of the Keychain).
+- **Up-to-date wording** — server and password are kept in the server profile and, with iCloud sync on, travel with it (changed again in 1.5.3: passwords back in the Keychain).
 - Built with Xcode 27.2.
 - **New Developer ID certificate on the Mac** — the DMG and Homebrew app are signed with a certificate from Apple's *Developer ID Certification Authority (G2)*; the previous one expires on 1 February 2027. Nothing changes for you: update as usual.
 

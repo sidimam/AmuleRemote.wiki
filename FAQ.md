@@ -36,6 +36,10 @@ If the server is unreachable, the connection **times out after 12 seconds** with
 
 On iOS, in **More → Connection test**, you can check whether the server's **EC port** (4712) answers and, optionally, whether a **web server** answers at a domain you enter (HTTPS or HTTP). Useful to tell network/VPN problems apart before even trying to log in. The test doesn't use the password: it only checks reachability.
 
+## What does «Unencrypted connection» mean?
+
+aMule's External Connections protocol (EC, port 4712) has no encryption: whoever can see the traffic sees the data and can try to guess the password offline. Since 1.5.3 the app shows *Unencrypted connection* under the password when the server address is reachable from the Internet (not a home-network address, a `.local`/`.lan`/`.home.arpa`/`.fritz.box` name or a VPN range). The safest setup is to keep port 4712 closed on the router and connect through a VPN to your home network; the warning is only informative and does not block the connection.
+
 ## "Authentication failed: wrong password"
 
 `ECPassword` in `amule.conf` must contain the **MD5 hash** of the password, not the plain-text password. Regenerate it with:
@@ -58,7 +62,7 @@ Since 1.3 the app no longer disconnects you after the idle period: it closes the
 
 On Apple TV make sure the app is at **1.4.2 or later**: earlier tvOS builds were shipped without the iCloud entitlements and could not sync. If the walkthrough says *No backup on iCloud* although another device has sync on, wait a few seconds and use **Search again**; iCloud delivers the data asynchronously after an install, and the device must use the same iCloud account.
 
-Turn on *Sync profiles with iCloud* in the app settings on one device: the profiles go to your iCloud account **with their passwords** (since 1.5.1 the password is part of the profile; earlier versions used the iCloud Keychain, which had to be on in the system settings of each device). On the other devices the connection screen offers **Restore N profiles from iCloud**. The sync is optional and can be turned off at any time; nothing is sent to the developer. It works on every official build (App Store, DMG, Homebrew); if the switch is greyed out you are running an unsigned local build.
+Turn on *Sync profiles with iCloud* in the app settings on one device. Since **1.5.3** the profiles (without passwords) and the app settings travel as **one encrypted file** (AES-GCM 256) in the app's iCloud folder — Apple TV reads the same encrypted copy from iCloud key-value storage — while the **passwords and the encryption key are in iCloud Keychain**. So **iCloud Keychain must be on** (*Settings → [your name] → iCloud → Passwords and Keychain*) on every device that syncs; if a device shows *Waiting for iCloud Keychain*, turn it on and wait a minute. On the other devices the connection screen offers **Restore N profiles from iCloud**. All your devices must be on 1.5.3 or later: 1.5.1 and 1.5.2 kept the password in plain text in the profile and no longer see the encrypted configuration. The sync is optional and can be turned off at any time; nothing is sent to the developer. It works on every official build (App Store, DMG, Homebrew); if the switch is greyed out you are running an unsigned local build.
 
 ## Where are the quick actions?
 
