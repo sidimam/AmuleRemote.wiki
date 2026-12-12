@@ -16,6 +16,12 @@ Since 1.4 the app has no notification switches of its own: it asks for the syste
 
 *More → About → Show the introduction again* (iPhone, iPad, Vision Pro), *Settings ⌘, → About* (Mac) or *Settings → About* (Apple TV). The introduction also offers the iCloud backup restore and the notification consent, so it is the quickest way to set up a new device.
 
+## Which aMule versions does the app work with?
+
+aMule 2.3.x and aMule 3.0 to 3.2 (tested with aMule 3.2.0 in the `ngosang/amule:3.2.0-1` container, December 2026). aMule 3.2.0 fixes 15 security issues, 11 of them also present in 2.3.x, so it is worth upgrading the server. If your server listens on every interface, keep `ECAddress` empty or set it to the address the app connects to: since 3.1.0 a brand-new configuration accepts remote-control connections only from the same machine.
+
+**Do not upgrade the server to aMule 3.3.0 yet.** It refuses External Connections clients older than 3.3.0 and changes how the password is checked, so the app cannot log in until it is updated for it. With Docker, pin the image to a 3.2.x tag instead of `latest`.
+
 ## The app connects but I see no downloads / servers / preferences
 
 Make sure you are on a recent version. A long-fixed bug left the lists empty because concurrent EC requests overlapped. Update to the latest build.
