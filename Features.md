@@ -2,6 +2,16 @@
 
 > Release-by-release history: [changelog.md](https://github.com/sidimam/AmuleRemote/blob/main/changelog.md) · [GitHub Releases](https://github.com/sidimam/AmuleRemote/releases)
 
+## What's new in version 1.5.4 (build 32)
+
+> **1.5.4 (build 32, 18 Dec 2026)** — additional information in search
+
+- **Covers and ratings** — when the optional *amule-info* companion service runs on your aMule server (port 4719, path `/info`), search results show a small cover next to the name and a rating badge (★ 8.0 for movies and TV shows, ★ 4.1/5 for books, the Apple Music chart position for music), with the same colours as aMule's web interface. Tap the cover for a detail sheet: plot, credits, ratings, a 30-second preview for music and links to the source (no links on Apple TV).
+- **Sort by rating** — new *Rating* sort ("Giudizio" in Italian, as in the web interface): sort menu on iPhone, iPad and Apple Vision Pro, a table column on the Mac, and on Apple TV a new *Sort* picker (Sources, Name, Size, Rating).
+- **Already downloaded** — a blue (i) next to files you have already downloaded: download date, original name, whether it is still in the downloads folder and where it is now in your library.
+- **Settings** show an *Additional information* row with the status of the service and an (i).
+- The app holds no keys and no sources: everything comes from your own server, which the app reaches with your EC password. Without the service nothing changes.
+
 ## What's new in version 1.5.3 (build 31)
 
 > **1.5.3 (build 31, 6 Dec 2026)** — security update

@@ -8,6 +8,7 @@
 - No data is sent to the developers or to third parties.
 - No advertising, no tracking, no accounts.
 - The only network communication happens between the device and the aMule server specified by the user, over the EC (External Connections) protocol.
+- **Optional additional information** (since 1.5.4): if the user runs the companion *amule-info* service on the same server, the app sends it the names of the search results (authenticated with a hash of the EC password) and receives covers, ratings and descriptions. Cover images and 30-second previews are loaded directly from the public sources that publish them (for example TMDB, Open Library, Wikipedia, Apple): like any web request they see the device's IP address, but no account, identifier or personal data is sent. Without the service the app contacts nothing but the aMule server.
 - The app does not download files to the device and contains no catalog of content.
 - Notifications are generated locally on the device; no push server is involved.
 
