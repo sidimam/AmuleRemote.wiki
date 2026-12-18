@@ -2,6 +2,13 @@
 
 > Release-by-release history: [changelog.md](https://github.com/sidimam/AmuleRemote/blob/main/changelog.md) · [GitHub Releases](https://github.com/sidimam/AmuleRemote/releases)
 
+## What's new in version 1.5.5 (build 33)
+
+> **1.5.5 (build 33, 18 Dec 2026)** — automatic download category
+
+- **Automatic category** — when you download a search result, the app picks the aMule category from the file type: video → Movies (TV series when the name has S01E02 or 1x02), music → Music, ebooks and PDFs → Books (Comics for cbr/cbz and comic names), programs and disk images → Software. Categories are matched by name (Film/Movies, Serie TV, Musica/Music, Libri/Books, Fumetti/Comics, Software); if a category does not exist on your server, the download stays without category.
+- **Always editable** — on iPhone, iPad, Apple Vision Pro and Apple TV the download dialog shows *Download to Movies* first, then the other categories and *Download without category*; on the Mac the context menu shows *Download to Movies* and *Download to category* (your categories plus *No category*). Double click and the *Download* button use the automatic category.
+
 ## What's new in version 1.5.4 (build 32)
 
 > **1.5.4 (build 32, 18 Dec 2026)** — additional information in search
