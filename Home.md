@@ -34,7 +34,7 @@ The app does not download files to your device and contains no catalog of conten
 
 - **[📥 Download](Download)** — get the app for Mac (DMG, Homebrew, Mac App Store), iPhone/iPad, Apple Vision Pro and Apple TV
 - **[Server setup](Server-setup)** — how to enable External Connections on `amuled` (including Unraid/Docker)
-- **[Features](Features)** — everything you can do, and what's new in 1.5.5 (automatic download category), 1.5.4 (covers, ratings and *already downloaded* in search, Rating sort), 1.5.3 (passwords only in the Keychain, encrypted iCloud configuration, unencrypted connection warning), 1.5.2 (explanations behind an (i) button, Mac signed with the new G2 Developer ID), 1.5.1 (lower idle CPU, password in the server profile) and 1.5 (iPhone Duo layouts, server lists, Continuity, Share Extension, controls and widget)
+- **[Features](Features)** — everything you can do, and what's new in 1.5.6 (*More* organised like Settings on iPhone and iPad), 1.5.5 (automatic download category), 1.5.4 (covers, ratings and *already downloaded* in search, Rating sort), 1.5.3 (passwords only in the Keychain, encrypted iCloud configuration, unencrypted connection warning), 1.5.2 (explanations behind an (i) button, Mac signed with the new G2 Developer ID), 1.5.1 (lower idle CPU, password in the server profile) and 1.5 (iPhone Duo layouts, server lists, Continuity, Share Extension, controls and widget)
 - **[Apple TV](Apple-TV)** — the tvOS app and how to use it with the Siri Remote
 - **[Building and signing](Building-and-signing)** — how to build the apps from source
 - **[Installing on iPhone and iPad](Installing-on-iPhone-and-iPad)** — via Xcode or TestFlight

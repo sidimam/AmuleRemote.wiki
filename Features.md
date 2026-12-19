@@ -2,6 +2,12 @@
 
 > Release-by-release history: [changelog.md](https://github.com/sidimam/AmuleRemote/blob/main/changelog.md) · [GitHub Releases](https://github.com/sidimam/AmuleRemote/releases)
 
+## What's new in version 1.5.6 (build 35)
+
+> **1.5.6 (build 35, 19 Dec 2026)** — iPhone, iPad and Apple Vision Pro: *More* organised like the Settings app (the Mac and Apple TV stay on 1.5.5)
+
+- **More organised like Settings** — on iPhone, *More* is a list of topics with coloured icons (server, statistics, log, test connection, server lists, profiles, general, appearance, notifications, iCloud, Face ID, about); each topic opens its page and each choice its list of options, as in the Settings app. On iPad and Apple Vision Pro the topics sit in a column with the page next to it, as in Settings on iPadOS.
+
 ## What's new in version 1.5.5 (build 33)
 
 > **1.5.5 (build 33, 18 Dec 2026)** — automatic download category
