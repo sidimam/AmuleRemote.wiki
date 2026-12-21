@@ -2,6 +2,12 @@
 
 > Release-by-release history: [changelog.md](https://github.com/sidimam/AmuleRemote/blob/main/changelog.md) · [GitHub Releases](https://github.com/sidimam/AmuleRemote/releases)
 
+## What's new in version 1.5.7 (build 37)
+
+> **1.5.7 (build 37, 21 Dec 2026)** — iPhone, iPad and Apple Vision Pro: *More* on iPad laid out like Settings on iPadOS (the Mac and Apple TV stay on 1.5.5)
+
+- **More on iPad like Settings** — on iPad, Apple Vision Pro and the open iPhone Duo, choosing *More* turns the sidebar into the list of topics, always visible, with the topic page next to it; ‹ at the top of the column goes back to Transfers, Search and Servers. In 1.5.6 the topics were a third column that slid over the page in portrait.
+
 ## What's new in version 1.5.6 (build 35)
 
 > **1.5.6 (build 35, 19 Dec 2026)** — iPhone, iPad and Apple Vision Pro: *More* organised like the Settings app (the Mac and Apple TV stay on 1.5.5)
