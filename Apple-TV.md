@@ -24,8 +24,8 @@ If you prefer to type: the **host** field uses the URL keyboard, the **port** th
 
 | Tab | What you can do |
 |---|---|
-| **Transfers** | Download queue with progress bar (colored by state), speed, sources, priority, ETA. Select a row → **Resume / Pause / Stop / Priority… / Delete**. Press **Play/Pause** on the Siri Remote to pause or resume the highlighted download. Buttons at the top: **Add eD2k link**, **Pause all / Resume all**, **Remove completed**. |
-| **Search** | Search field with a **Search** button (on-screen keyboard, dictation, iPhone keyboard — fixed in 1.4), **Local / Global (server)** switch, progress bar and **Stop**. Results already in your transfers are red, already downloaded files are green. Select a result → **Download**. |
+| **Transfers** | Category tabs, then the download queue with progress bar, status pill, category, speed, sources, priority, ETA. Select a row → **Resume / Pause / Stop / Priority… / Delete**. Press **Play/Pause** on the Siri Remote to pause or resume the highlighted download. Buttons at the top: **Add eD2k link**, **Pause all / Resume all**, **Remove completed**. |
+| **Search** | Search field with a **Search** button (on-screen keyboard, dictation, iPhone keyboard — fixed in 1.4), **Local / Global (server)** switch, progress bar and **Stop**. Results already in your transfers carry a *Queued* pill, already downloaded files *Downloaded*; each row shows its category. Select a result → **Download**. |
 | **Servers** | Server list with users, files and ping; select a server → **Connect / Remove**. Buttons for eD2k connect/disconnect, Kad start/stop and reload. |
 | **Statistics** | Speeds, limits, networks, transfers and the aMule server version, same sections as the other platforms. |
 | **Settings** | Active profile, appearance, language, **App color** *(1.4)*, **Sync profiles with iCloud**, Disconnect, **About** (version, author, MIT license, wiki, report a problem, privacy — shown as text, since the Apple TV has no browser — and **Show the introduction again**). |

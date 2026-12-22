@@ -2,6 +2,18 @@
 
 > Release-by-release history: [changelog.md](https://github.com/sidimam/AmuleRemote/blob/main/changelog.md) · [GitHub Releases](https://github.com/sidimam/AmuleRemote/releases)
 
+## What's new in version 1.5.8 (build 39)
+
+> **1.5.8 (build 39, 22 Dec 2026)** — same look as aMule's web interface, on every platform
+
+- **Coloured sections** — the sidebar on Mac, iPad and Apple Vision Pro and the *More* list on iPhone use the coloured tiles of the web menu.
+- **Category tabs** — above Transfers: *All · Movies · Music…*, each with its number of files. Every download and search result shows its category with the colour chosen in aMule.
+- **Status pills and progress** — downloading green, waiting orange, stopped or error red, paused and completed grey; the bar is always blue, with the percentage inside. In Search, *Queued* and *Downloaded* are pills instead of coloured names.
+- **Mac** — new column order; the category changes from a menu in the row, in Transfers and in Search, where the download button is in the row too.
+- **Apple TV and Apple Watch** — tabs, pills and *Category…* in the download dialog on Apple TV; status pill and category on Apple Watch.
+- **Blue controls with the green icon** — with the original green icon, buttons and links are blue, as on the web. The other app colors still tint the whole app.
+- **Fixed** — a deleted server profile no longer comes back at the next launch; the poster sheet stays open while a search is running; category colours had red and blue swapped; switching server no longer shows the previous server's settings; readability on Apple Vision Pro; labels that stayed in Italian in the other languages.
+
 ## What's new in version 1.5.7 (build 37)
 
 > **1.5.7 (build 37, 21 Dec 2026)** — iPhone, iPad and Apple Vision Pro: *More* on iPad laid out like Settings on iPadOS (the Mac and Apple TV stay on 1.5.5)
@@ -130,7 +142,7 @@ On the connection screen, the **"Try the demo mode"** button (or `DEMO` as host 
 ## Transfers (downloads)
 
 - Download queue with **progress**, speed, **sources**, ETA, priority and **age** (how many days the file has been queued).
-- Progress bar **colored by state**: green = complete, blue = transferring, orange = paused, red = waiting with no sources, dark red = error.
+- **Category tabs** with the number of files, blue progress bar with the percentage inside, and the status as a **coloured pill**: green = downloading, orange = waiting, red = stopped or error, grey = paused or completed *(1.5.8)*.
 - Actions: **pause / resume / stop / delete**, **priority** (low/normal/high/auto), **category** assignment.
 - **Multi-selection** (✓ → Select) with an action bar to apply actions to several files at once.
 - **Add eD2k links** (`ed2k://…`).
@@ -144,7 +156,7 @@ On the connection screen, the **"Try the demo mode"** button (or `DEMO` as host 
 - **Tabbed search**: every search opens a tab; go back to previous searches and download files whenever you like.
 - **Automatic timeout** of 120 seconds: a search that runs too long stops by itself (results already received are kept).
 - Double-click / tap a result to start downloading it.
-- **Highlighted results**: a file already in your transfers appears in **red**, one you already downloaded in **green**.
+- **Marked results**: a file already in your transfers has a *Queued* pill, one you already downloaded a *Downloaded* pill *(1.5.8)*.
 
 ## Servers
 

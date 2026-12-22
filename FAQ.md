@@ -92,7 +92,7 @@ That's a **server** configuration matter, not the app's: check the paths in *aMu
 
 ## The app icon didn't change color
 
-Since 1.4 the setting is called **App color** and always tints the interface (buttons, links, toggles, selected tab) on every platform. The *icon* changes on iPhone, iPad and Apple Vision Pro (iOS 16+), and the Mac Dock icon follows while the app is running. Apple Watch always shows the original icon: watchOS offers no API for alternate icons. On the Mac, the icon shown in the Finder/Applications folder stays the original too; on Apple TV the icon never changes (only the colors do).
+Since 1.4 the setting is called **App color** and always tints the interface (buttons, links, toggles, selected tab) on every platform (with the original green icon they are blue since 1.5.8, as in aMule's web interface). The *icon* changes on iPhone, iPad and Apple Vision Pro (iOS 16+), and the Mac Dock icon follows while the app is running. Apple Watch always shows the original icon: watchOS offers no API for alternate icons. On the Mac, the icon shown in the Finder/Applications folder stays the original too; on Apple TV the icon never changes (only the colors do).
 
 ## On Apple TV I cannot select «Restore from iCloud» or type the password
 
